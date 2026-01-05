@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+spacy
+slugify
+unicode
+pymorphy2==0.9.1

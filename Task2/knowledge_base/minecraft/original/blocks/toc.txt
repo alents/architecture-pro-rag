@@ -1,0 +1,15 @@
+Crafting Table
+Furnace
+Chest
+Block of Diamond
+Block of Iron
+Block of Redstone
+Observer
+Piston
+Sticky Piston
+Redstone Repeater
+Redstone Comparator
+Lever
+Button
+Redstone Lamp
+Hopper

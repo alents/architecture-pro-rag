@@ -1,0 +1,1424 @@
+{
+  "mobs": [
+    {
+      "entity_id": "mob_creeper",
+      "canonical": "Creeper",
+      "type": "mob",
+      "aliases": [
+        "Creepers"
+      ],
+      "replacement": "Kazi Rate"
+    },
+    {
+      "entity_id": "mob_zombie",
+      "canonical": "Zombie",
+      "type": "mob",
+      "aliases": [
+        "Zombies"
+      ],
+      "replacement": "Vona Quri"
+    },
+    {
+      "entity_id": "mob_skeleton",
+      "canonical": "Skeleton",
+      "type": "mob",
+      "aliases": [
+        "Skeletons"
+      ],
+      "replacement": "Napo Kanu"
+    },
+    {
+      "entity_id": "mob_spider",
+      "canonical": "Spider",
+      "type": "mob",
+      "aliases": [
+        "Spiders"
+      ],
+      "replacement": "Soqu Vora"
+    },
+    {
+      "entity_id": "mob_cave_spider",
+      "canonical": "Cave Spider",
+      "type": "mob",
+      "aliases": [
+        "Cave Spiders"
+      ],
+      "replacement": "Rior Lion"
+    },
+    {
+      "entity_id": "mob_enderman",
+      "canonical": "Enderman",
+      "type": "mob",
+      "aliases": [
+        "Endermen"
+      ],
+      "replacement": "Raor Elso"
+    },
+    {
+      "entity_id": "mob_iron_golem",
+      "canonical": "Iron Golem",
+      "type": "mob",
+      "aliases": [
+        "Iron Golems",
+        "Golem",
+        "Golems"
+      ],
+      "replacement": "Orle Navo"
+    },
+    {
+      "entity_id": "mob_snow_golem",
+      "canonical": "Snow Golem",
+      "type": "mob",
+      "aliases": [
+        "Snow Golems",
+        "Snowman",
+        "Snowmen"
+      ],
+      "replacement": "Rivi Nuso"
+    },
+    {
+      "entity_id": "mob_ender_dragon",
+      "canonical": "Ender Dragon",
+      "type": "mob",
+      "aliases": [
+        "Ender Dragons",
+        "Dragon",
+        "Dragons"
+      ],
+      "replacement": "Elvi Qunu"
+    },
+    {
+      "entity_id": "mob_wither",
+      "canonical": "Wither",
+      "type": "mob",
+      "aliases": [
+        "Withers"
+      ],
+      "replacement": "Tapo Dada"
+    },
+    {
+      "entity_id": "mob_villager",
+      "canonical": "Villager",
+      "type": "mob",
+      "aliases": [
+        "Villagers"
+      ],
+      "replacement": "Nara Mile"
+    },
+    {
+      "entity_id": "mob_zombie_villager",
+      "canonical": "Zombie Villager",
+      "type": "mob",
+      "aliases": [
+        "Zombie Villagers"
+      ],
+      "replacement": "Elra Nupo"
+    },
+    {
+      "entity_id": "mob_witch",
+      "canonical": "Witch",
+      "type": "mob",
+      "aliases": [
+        "Witches"
+      ],
+      "replacement": "Orvo Oron"
+    },
+    {
+      "entity_id": "mob_slime",
+      "canonical": "Slime",
+      "type": "mob",
+      "aliases": [
+        "Slimes"
+      ],
+      "replacement": "Mivo Quor"
+    },
+    {
+      "entity_id": "mob_magma_cube",
+      "canonical": "Magma Cube",
+      "type": "mob",
+      "aliases": [
+        "Magma Cubes"
+      ],
+      "replacement": "Tari Numi"
+    },
+    {
+      "entity_id": "mob_pig",
+      "canonical": "Pig",
+      "type": "mob",
+      "aliases": [
+        "Pigs"
+      ],
+      "replacement": "Leon Dami"
+    },
+    {
+      "entity_id": "mob_cow",
+      "canonical": "Cow",
+      "type": "mob",
+      "aliases": [
+        "Cows"
+      ],
+      "replacement": "Nute Navo"
+    },
+    {
+      "entity_id": "mob_chicken",
+      "canonical": "Chicken",
+      "type": "mob",
+      "aliases": [
+        "Chickens"
+      ],
+      "replacement": "Soel Elax"
+    },
+    {
+      "entity_id": "mob_sheep",
+      "canonical": "Sheep",
+      "type": "mob",
+      "aliases": [],
+      "replacement": "Ripo Orri"
+    },
+    {
+      "entity_id": "mob_wolf",
+      "canonical": "Wolf",
+      "type": "mob",
+      "aliases": [
+        "Wolves"
+      ],
+      "replacement": "Ravi Miri"
+    },
+    {
+      "entity_id": "mob_fox",
+      "canonical": "Fox",
+      "type": "mob",
+      "aliases": [
+        "Foxes"
+      ],
+      "replacement": "Nuka Rili"
+    },
+    {
+      "entity_id": "mob_rabbit",
+      "canonical": "Rabbit",
+      "type": "mob",
+      "aliases": [
+        "Rabbits"
+      ],
+      "replacement": "Rite Naon"
+    },
+    {
+      "entity_id": "mob_parrot",
+      "canonical": "Parrot",
+      "type": "mob",
+      "aliases": [
+        "Parrots"
+      ],
+      "replacement": "Vira Mili"
+    },
+    {
+      "entity_id": "mob_turtle",
+      "canonical": "Turtle",
+      "type": "mob",
+      "aliases": [
+        "Turtles"
+      ],
+      "replacement": "Ripo Vinu"
+    },
+    {
+      "entity_id": "mob_shulker",
+      "canonical": "Shulker",
+      "type": "mob",
+      "aliases": [
+        "Shulkers"
+      ],
+      "replacement": "Elqu Liri"
+    },
+    {
+      "entity_id": "mob_phantom",
+      "canonical": "Phantom",
+      "type": "mob",
+      "aliases": [
+        "Phantoms"
+      ],
+      "replacement": "Tevi Naqu"
+    },
+    {
+      "entity_id": "mob_evoker",
+      "canonical": "Evoker",
+      "type": "mob",
+      "aliases": [
+        "Evokers"
+      ],
+      "replacement": "Ziso Mivi"
+    },
+    {
+      "entity_id": "mob_illager",
+      "canonical": "Illager",
+      "type": "mob",
+      "aliases": [
+        "Illagers"
+      ],
+      "replacement": "Mita Mior"
+    },
+    {
+      "entity_id": "mob_pillager",
+      "canonical": "Pillager",
+      "type": "mob",
+      "aliases": [
+        "Pillagers"
+      ],
+      "replacement": "Quon Rali"
+    },
+    {
+      "entity_id": "mob_vindicator",
+      "canonical": "Vindicator",
+      "type": "mob",
+      "aliases": [
+        "Vindicators"
+      ],
+      "replacement": "Teta Ripo"
+    },
+    {
+      "entity_id": "mob_ravager",
+      "canonical": "Ravager",
+      "type": "mob",
+      "aliases": [
+        "Ravagers"
+      ],
+      "replacement": "Quta Voor"
+    },
+    {
+      "entity_id": "mob_wandering_trader",
+      "canonical": "Wandering Trader",
+      "type": "mob",
+      "aliases": [
+        "Wandering Traders"
+      ],
+      "replacement": "Nuso Lipo"
+    },
+    {
+      "entity_id": "mob_stray",
+      "canonical": "Stray",
+      "type": "mob",
+      "aliases": [
+        "Strays"
+      ],
+      "replacement": "Elor Ravi"
+    },
+    {
+      "entity_id": "mob_husk",
+      "canonical": "Husk",
+      "type": "mob",
+      "aliases": [
+        "Husks"
+      ],
+      "replacement": "Vida Lezi"
+    }
+  ],
+  "blocks": [
+    {
+      "entity_id": "block_stone",
+      "canonical": "Stone",
+      "type": "block",
+      "aliases": [
+        "Stones"
+      ],
+      "replacement": "Mipo Kanu"
+    },
+    {
+      "entity_id": "block_grass",
+      "canonical": "Grass Block",
+      "type": "block",
+      "aliases": [
+        "Grass Blocks",
+        "Grass"
+      ],
+      "replacement": "Elnu Ziax"
+    },
+    {
+      "entity_id": "block_dirt",
+      "canonical": "Dirt",
+      "type": "block",
+      "aliases": [
+        "Dirts"
+      ],
+      "replacement": "Davi Sora"
+    },
+    {
+      "entity_id": "block_sand",
+      "canonical": "Sand",
+      "type": "block",
+      "aliases": [
+        "Sands"
+      ],
+      "replacement": "Mimi Ravo"
+    },
+    {
+      "entity_id": "block_sandstone",
+      "canonical": "Sandstone",
+      "type": "block",
+      "aliases": [
+        "Sandstones"
+      ],
+      "replacement": "Rion Quor"
+    },
+    {
+      "entity_id": "block_wood_oak",
+      "canonical": "Oak Wood",
+      "type": "block",
+      "aliases": [
+        "Oak Woods",
+        "Oak"
+      ],
+      "replacement": "Vile Lenu"
+    },
+    {
+      "entity_id": "block_wood_spruce",
+      "canonical": "Spruce Wood",
+      "type": "block",
+      "aliases": [
+        "Spruce Woods",
+        "Spruce"
+      ],
+      "replacement": "Onnu Nura"
+    },
+    {
+      "entity_id": "block_wood_birch",
+      "canonical": "Birch Wood",
+      "type": "block",
+      "aliases": [
+        "Birch Woods",
+        "Birch"
+      ],
+      "replacement": "Povo Lequ"
+    },
+    {
+      "entity_id": "block_wood_jungle",
+      "canonical": "Jungle Wood",
+      "type": "block",
+      "aliases": [
+        "Jungle Woods",
+        "Jungle"
+      ],
+      "replacement": "Vote Povo"
+    },
+    {
+      "entity_id": "block_wood_acacia",
+      "canonical": "Acacia Wood",
+      "type": "block",
+      "aliases": [
+        "Acacia Woods",
+        "Acacia"
+      ],
+      "replacement": "Lena Nuax"
+    },
+    {
+      "entity_id": "block_wood_dark_oak",
+      "canonical": "Dark Oak Wood",
+      "type": "block",
+      "aliases": [
+        "Dark Oak Woods",
+        "Dark Oak"
+      ],
+      "replacement": "Daax Rili"
+    },
+    {
+      "entity_id": "block_crafting_table",
+      "canonical": "Crafting Table",
+      "type": "block",
+      "aliases": [
+        "Workbench",
+        "Tables"
+      ],
+      "replacement": "Nuor Vomi"
+    },
+    {
+      "entity_id": "block_furnace",
+      "canonical": "Furnace",
+      "type": "block",
+      "aliases": [
+        "Furnaces"
+      ],
+      "replacement": "Zina Temi"
+    },
+    {
+      "entity_id": "block_chest",
+      "canonical": "Chest",
+      "type": "block",
+      "aliases": [
+        "Chests"
+      ],
+      "replacement": "Dana Quvo"
+    },
+    {
+      "entity_id": "block_redstone",
+      "canonical": "Redstone Block",
+      "type": "block",
+      "aliases": [
+        "Redstone Blocks"
+      ],
+      "replacement": "Navo Orzi"
+    },
+    {
+      "entity_id": "block_piston",
+      "canonical": "Piston",
+      "type": "block",
+      "aliases": [
+        "Pistons"
+      ],
+      "replacement": "Axqu Daax"
+    },
+    {
+      "entity_id": "block_sticky_piston",
+      "canonical": "Sticky Piston",
+      "type": "block",
+      "aliases": [
+        "Sticky Pistons"
+      ],
+      "replacement": "Quon Dana"
+    },
+    {
+      "entity_id": "block_observer",
+      "canonical": "Observer",
+      "type": "block",
+      "aliases": [
+        "Observers"
+      ],
+      "replacement": "Vior Vonu"
+    },
+    {
+      "entity_id": "block_hopper",
+      "canonical": "Hopper",
+      "type": "block",
+      "aliases": [
+        "Hoppers"
+      ],
+      "replacement": "Riri Leon"
+    },
+    {
+      "entity_id": "block_redstone_lamp",
+      "canonical": "Redstone Lamp",
+      "type": "block",
+      "aliases": [
+        "Lamps"
+      ],
+      "replacement": "Axon Orra"
+    },
+    {
+      "entity_id": "block_glass",
+      "canonical": "Glass",
+      "type": "block",
+      "aliases": [
+        "Glasses"
+      ],
+      "replacement": "Leon Poon"
+    },
+    {
+      "entity_id": "block_glass_colored",
+      "canonical": "Colored Glass",
+      "type": "block",
+      "aliases": [
+        "Colored Glasses"
+      ],
+      "replacement": "Daon Riax"
+    },
+    {
+      "entity_id": "block_iron_block",
+      "canonical": "Block of Iron",
+      "type": "block",
+      "aliases": [
+        "Iron Blocks",
+        "Iron"
+      ],
+      "replacement": "Raso Leso"
+    },
+    {
+      "entity_id": "block_gold_block",
+      "canonical": "Block of Gold",
+      "type": "block",
+      "aliases": [
+        "Gold Blocks",
+        "Gold"
+      ],
+      "replacement": "Naon Vina"
+    },
+    {
+      "entity_id": "block_diamond_block",
+      "canonical": "Block of Diamond",
+      "type": "block",
+      "aliases": [
+        "Diamond Blocks",
+        "Diamond"
+      ],
+      "replacement": "Zior Nuso"
+    },
+    {
+      "entity_id": "block_coal_block",
+      "canonical": "Block of Coal",
+      "type": "block",
+      "aliases": [
+        "Coal Blocks",
+        "Coal"
+      ],
+      "replacement": "Daax Onel"
+    },
+    {
+      "entity_id": "block_lapis_block",
+      "canonical": "Block of Lapis Lazuli",
+      "type": "block",
+      "aliases": [
+        "Lapis Blocks",
+        "Lapis"
+      ],
+      "replacement": "Quso Dale"
+    },
+    {
+      "entity_id": "block_redstone_ore",
+      "canonical": "Redstone Ore",
+      "type": "block",
+      "aliases": [
+        "Redstone"
+      ],
+      "replacement": "Quli Daon"
+    },
+    {
+      "entity_id": "block_emerald_ore",
+      "canonical": "Emerald Ore",
+      "type": "block",
+      "aliases": [
+        "Emeralds"
+      ],
+      "replacement": "Vida Oror"
+    },
+    {
+      "entity_id": "block_diamond_ore",
+      "canonical": "Diamond Ore",
+      "type": "block",
+      "aliases": [
+        "Diamonds"
+      ],
+      "replacement": "Lete Kada"
+    },
+    {
+      "entity_id": "block_gold_ore",
+      "canonical": "Gold Ore",
+      "type": "block",
+      "aliases": [
+        "Gold"
+      ],
+      "replacement": "Vinu Nunu"
+    },
+    {
+      "entity_id": "block_iron_ore",
+      "canonical": "Iron Ore",
+      "type": "block",
+      "aliases": [
+        "Iron"
+      ],
+      "replacement": "Quvi Taka"
+    },
+    {
+      "entity_id": "block_coal_ore",
+      "canonical": "Coal Ore",
+      "type": "block",
+      "aliases": [
+        "Coal"
+      ],
+      "replacement": "Popo Rina"
+    },
+    {
+      "entity_id": "block_lapis_ore",
+      "canonical": "Lapis Lazuli Ore",
+      "type": "block",
+      "aliases": [
+        "Lapis"
+      ],
+      "replacement": "Mili Rira"
+    },
+    {
+      "entity_id": "block_soul_sand",
+      "canonical": "Soul Sand",
+      "type": "block",
+      "aliases": [
+        "Soul Sands"
+      ],
+      "replacement": "Ranu Teso"
+    },
+    {
+      "entity_id": "block_netherrack",
+      "canonical": "Netherrack",
+      "type": "block",
+      "aliases": [
+        "Netherracks"
+      ],
+      "replacement": "Temi Miqu"
+    },
+    {
+      "entity_id": "block_obsidian",
+      "canonical": "Obsidian",
+      "type": "block",
+      "aliases": [
+        "Obsidians"
+      ],
+      "replacement": "Rina Lera"
+    },
+    {
+      "entity_id": "block_end_stone",
+      "canonical": "End Stone",
+      "type": "block",
+      "aliases": [
+        "End Stones"
+      ],
+      "replacement": "Orvi Lepo"
+    },
+    {
+      "entity_id": "block_mossy_cobblestone",
+      "canonical": "Mossy Cobblestone",
+      "type": "block",
+      "aliases": [
+        "Mossy Cobblestones"
+      ],
+      "replacement": "Nuso Axri"
+    },
+    {
+      "entity_id": "block_soul_soil",
+      "canonical": "Soul Soil",
+      "type": "block",
+      "aliases": [
+        "Soul Soils"
+      ],
+      "replacement": "Levo Kapo"
+    },
+    {
+      "entity_id": "block_netherite_block",
+      "canonical": "Block of Netherite",
+      "type": "block",
+      "aliases": [
+        "Netherite Blocks",
+        "Netherite"
+      ],
+      "replacement": "Naka Kavo"
+    },
+    {
+      "entity_id": "block_amethyst_block",
+      "canonical": "Amethyst Block",
+      "type": "block",
+      "aliases": [
+        "Amethyst Blocks",
+        "Amethyst"
+      ],
+      "replacement": "Miqu Tana"
+    },
+    {
+      "entity_id": "block_crying_obsidian",
+      "canonical": "Crying Obsidian",
+      "type": "block",
+      "aliases": [
+        "Crying Obsidians"
+      ],
+      "replacement": "Nupo Viax"
+    },
+    {
+      "entity_id": "block_beacon",
+      "canonical": "Beacon",
+      "type": "block",
+      "aliases": [
+        "Beacons"
+      ],
+      "replacement": "Qumi Nami"
+    },
+    {
+      "entity_id": "block_pumpkin",
+      "canonical": "Pumpkin",
+      "type": "block",
+      "aliases": [
+        "Pumpkins"
+      ],
+      "replacement": "Vira Ziel"
+    },
+    {
+      "entity_id": "block_jack_o_lantern",
+      "canonical": "Jack o'Lantern",
+      "type": "block",
+      "aliases": [
+        "Jack o'Lanterns"
+      ],
+      "replacement": "Miqu Tael"
+    },
+    {
+      "entity_id": "block_poppy",
+      "canonical": "Poppy",
+      "type": "block",
+      "aliases": [
+        "Poppies"
+      ],
+      "replacement": "Miso Nuli"
+    }
+  ],
+  "items": [
+    {
+      "entity_id": "item_diamond",
+      "canonical": "Diamond",
+      "type": "item",
+      "aliases": [
+        "Diamonds"
+      ],
+      "replacement": "Mita Pota"
+    },
+    {
+      "entity_id": "item_iron_ingot",
+      "canonical": "Iron Ingot",
+      "type": "item",
+      "aliases": [
+        "Iron Ingots",
+        "Iron"
+      ],
+      "replacement": "Orvo Quna"
+    },
+    {
+      "entity_id": "item_gold_ingot",
+      "canonical": "Gold Ingot",
+      "type": "item",
+      "aliases": [
+        "Gold Ingots",
+        "Gold"
+      ],
+      "replacement": "Zika Nari"
+    },
+    {
+      "entity_id": "item_emerald",
+      "canonical": "Emerald",
+      "type": "item",
+      "aliases": [
+        "Emeralds"
+      ],
+      "replacement": "Vina Leon"
+    },
+    {
+      "entity_id": "item_coal",
+      "canonical": "Coal",
+      "type": "item",
+      "aliases": [
+        "Coals"
+      ],
+      "replacement": "Teka Nazi"
+    },
+    {
+      "entity_id": "item_lapis_lazuli",
+      "canonical": "Lapis Lazuli",
+      "type": "item",
+      "aliases": [
+        "Lapises"
+      ],
+      "replacement": "Kami Rara"
+    },
+    {
+      "entity_id": "item_diamond_sword",
+      "canonical": "Diamond Sword",
+      "type": "item",
+      "aliases": [
+        "Diamond Swords"
+      ],
+      "replacement": "Livo Rale"
+    },
+    {
+      "entity_id": "item_iron_sword",
+      "canonical": "Iron Sword",
+      "type": "item",
+      "aliases": [
+        "Iron Swords"
+      ],
+      "replacement": "Tael Voli"
+    },
+    {
+      "entity_id": "item_gold_sword",
+      "canonical": "Gold Sword",
+      "type": "item",
+      "aliases": [
+        "Gold Swords"
+      ],
+      "replacement": "Riel Somi"
+    },
+    {
+      "entity_id": "item_bow",
+      "canonical": "Bow",
+      "type": "item",
+      "aliases": [
+        "Bows"
+      ],
+      "replacement": "Taax Teda"
+    },
+    {
+      "entity_id": "item_crossbow",
+      "canonical": "Crossbow",
+      "type": "item",
+      "aliases": [
+        "Crossbows"
+      ],
+      "replacement": "Nuna Nana"
+    },
+    {
+      "entity_id": "item_arrow",
+      "canonical": "Arrow",
+      "type": "item",
+      "aliases": [
+        "Arrows"
+      ],
+      "replacement": "Raon Voka"
+    },
+    {
+      "entity_id": "item_torch",
+      "canonical": "Torch",
+      "type": "item",
+      "aliases": [
+        "Torches"
+      ],
+      "replacement": "Mile Elmi"
+    },
+    {
+      "entity_id": "item_bucket",
+      "canonical": "Bucket",
+      "type": "item",
+      "aliases": [
+        "Buckets"
+      ],
+      "replacement": "Sozi Tepo"
+    },
+    {
+      "entity_id": "item_water_bucket",
+      "canonical": "Water Bucket",
+      "type": "item",
+      "aliases": [
+        "Water Buckets"
+      ],
+      "replacement": "Orra Orax"
+    },
+    {
+      "entity_id": "item_lava_bucket",
+      "canonical": "Lava Bucket",
+      "type": "item",
+      "aliases": [
+        "Lava Buckets"
+      ],
+      "replacement": "Lika Tera"
+    },
+    {
+      "entity_id": "item_shears",
+      "canonical": "Shears",
+      "type": "item",
+      "aliases": [],
+      "replacement": "Nuvi Riqu"
+    },
+    {
+      "entity_id": "item_fishing_rod",
+      "canonical": "Fishing Rod",
+      "type": "item",
+      "aliases": [
+        "Fishing Rods"
+      ],
+      "replacement": "Tele Nada"
+    },
+    {
+      "entity_id": "item_enchanted_book",
+      "canonical": "Enchanted Book",
+      "type": "item",
+      "aliases": [
+        "Enchanted Books"
+      ],
+      "replacement": "Sovi Elte"
+    },
+    {
+      "entity_id": "item_book",
+      "canonical": "Book",
+      "type": "item",
+      "aliases": [
+        "Books"
+      ],
+      "replacement": "Sora Soka"
+    },
+    {
+      "entity_id": "item_potion_healing",
+      "canonical": "Healing Potion",
+      "type": "item",
+      "aliases": [
+        "Healing Potions"
+      ],
+      "replacement": "Rili Lena"
+    },
+    {
+      "entity_id": "item_potion_strength",
+      "canonical": "Strength Potion",
+      "type": "item",
+      "aliases": [
+        "Strength Potions"
+      ],
+      "replacement": "Pote Nuka"
+    },
+    {
+      "entity_id": "item_potion_swiftness",
+      "canonical": "Swiftness Potion",
+      "type": "item",
+      "aliases": [
+        "Swiftness Potions"
+      ],
+      "replacement": "Lele Orax"
+    },
+    {
+      "entity_id": "item_apple",
+      "canonical": "Apple",
+      "type": "item",
+      "aliases": [
+        "Apples"
+      ],
+      "replacement": "Davo Tavi"
+    },
+    {
+      "entity_id": "item_golden_apple",
+      "canonical": "Golden Apple",
+      "type": "item",
+      "aliases": [
+        "Golden Apples"
+      ],
+      "replacement": "Rika Axli"
+    },
+    {
+      "entity_id": "item_carrot",
+      "canonical": "Carrot",
+      "type": "item",
+      "aliases": [
+        "Carrots"
+      ],
+      "replacement": "Rior Onor"
+    },
+    {
+      "entity_id": "item_potato",
+      "canonical": "Potato",
+      "type": "item",
+      "aliases": [
+        "Potatoes"
+      ],
+      "replacement": "Dale Orzi"
+    },
+    {
+      "entity_id": "item_bread",
+      "canonical": "Bread",
+      "type": "item",
+      "aliases": [],
+      "replacement": "Vora Nuso"
+    },
+    {
+      "entity_id": "item_iron_helmet",
+      "canonical": "Iron Helmet",
+      "type": "item",
+      "aliases": [
+        "Iron Helmets"
+      ],
+      "replacement": "Soda Axri"
+    },
+    {
+      "entity_id": "item_iron_chestplate",
+      "canonical": "Iron Chestplate",
+      "type": "item",
+      "aliases": [
+        "Iron Chestplates"
+      ],
+      "replacement": "Tavo Taor"
+    },
+    {
+      "entity_id": "item_iron_leggings",
+      "canonical": "Iron Leggings",
+      "type": "item",
+      "aliases": [
+        "Iron Leggings"
+      ],
+      "replacement": "Elmi Poka"
+    },
+    {
+      "entity_id": "item_iron_boots",
+      "canonical": "Iron Boots",
+      "type": "item",
+      "aliases": [
+        "Iron Boots"
+      ],
+      "replacement": "Leel Nupo"
+    },
+    {
+      "entity_id": "item_netherite_ingot",
+      "canonical": "Netherite Ingot",
+      "type": "item",
+      "aliases": [
+        "Netherite Ingots",
+        "Netherite"
+      ],
+      "replacement": "Sona Tapo"
+    },
+    {
+      "entity_id": "item_netherite_sword",
+      "canonical": "Netherite Sword",
+      "type": "item",
+      "aliases": [
+        "Netherite Swords"
+      ],
+      "replacement": "Poel Dari"
+    },
+    {
+      "entity_id": "item_netherite_pickaxe",
+      "canonical": "Netherite Pickaxe",
+      "type": "item",
+      "aliases": [
+        "Netherite Pickaxes"
+      ],
+      "replacement": "Lira Axvi"
+    },
+    {
+      "entity_id": "item_netherite_axe",
+      "canonical": "Netherite Axe",
+      "type": "item",
+      "aliases": [
+        "Netherite Axes"
+      ],
+      "replacement": "Zina Taka"
+    },
+    {
+      "entity_id": "item_netherite_shovel",
+      "canonical": "Netherite Shovel",
+      "type": "item",
+      "aliases": [
+        "Netherite Shovels"
+      ],
+      "replacement": "Tael Viri"
+    },
+    {
+      "entity_id": "item_netherite_helmet",
+      "canonical": "Netherite Helmet",
+      "type": "item",
+      "aliases": [
+        "Netherite Helmets"
+      ],
+      "replacement": "Pori Nazi"
+    },
+    {
+      "entity_id": "item_netherite_chestplate",
+      "canonical": "Netherite Chestplate",
+      "type": "item",
+      "aliases": [
+        "Netherite Chestplates"
+      ],
+      "replacement": "Teon Viel"
+    },
+    {
+      "entity_id": "item_netherite_leggings",
+      "canonical": "Netherite Leggings",
+      "type": "item",
+      "aliases": [
+        "Netherite Leggings"
+      ],
+      "replacement": "Sovo Quel"
+    },
+    {
+      "entity_id": "item_netherite_boots",
+      "canonical": "Netherite Boots",
+      "type": "item",
+      "aliases": [
+        "Netherite Boots"
+      ],
+      "replacement": "Vion Orvo"
+    },
+    {
+      "entity_id": "item_shulker_box",
+      "canonical": "Shulker Box",
+      "type": "item",
+      "aliases": [
+        "Shulker Boxes"
+      ],
+      "replacement": "Zipo Tavo"
+    },
+    {
+      "entity_id": "item_trident",
+      "canonical": "Trident",
+      "type": "item",
+      "aliases": [
+        "Tridents"
+      ],
+      "replacement": "Miax Kaor"
+    },
+    {
+      "entity_id": "item_elytra",
+      "canonical": "Elytra",
+      "type": "item",
+      "aliases": [
+        "Elytras"
+      ],
+      "replacement": "Ormi Nuel"
+    },
+    {
+      "entity_id": "item_beacon",
+      "canonical": "Beacon",
+      "type": "item",
+      "aliases": [
+        "Beacons"
+      ],
+      "replacement": "Leka Vivo"
+    }
+  ],
+  "structures": [
+    {
+      "entity_id": "str_village",
+      "canonical": "Village",
+      "type": "structure",
+      "aliases": [
+        "Villages",
+        "Settlement"
+      ],
+      "replacement": "Nuor Zita"
+    },
+    {
+      "entity_id": "str_pillager_outpost",
+      "canonical": "Pillager Outpost",
+      "type": "structure",
+      "aliases": [
+        "Outposts",
+        "Pillager Outposts"
+      ],
+      "replacement": "Voor Sote"
+    },
+    {
+      "entity_id": "str_mineshaft",
+      "canonical": "Mineshaft",
+      "type": "structure",
+      "aliases": [
+        "Mineshafts",
+        "Abandoned Mineshaft"
+      ],
+      "replacement": "Navi Rira"
+    },
+    {
+      "entity_id": "str_stronghold",
+      "canonical": "Stronghold",
+      "type": "structure",
+      "aliases": [
+        "Strongholds",
+        "Underground Stronghold"
+      ],
+      "replacement": "Soel Lite"
+    },
+    {
+      "entity_id": "str_end_city",
+      "canonical": "End City",
+      "type": "structure",
+      "aliases": [
+        "End Cities",
+        "End-City"
+      ],
+      "replacement": "Vimi Kana"
+    },
+    {
+      "entity_id": "str_bastion_remnant",
+      "canonical": "Bastion Remnant",
+      "type": "structure",
+      "aliases": [
+        "Bastions",
+        "Bastion"
+      ],
+      "replacement": "Vion Ravi"
+    },
+    {
+      "entity_id": "str_ruined_portal",
+      "canonical": "Ruined Portal",
+      "type": "structure",
+      "aliases": [
+        "Ruined Portals",
+        "Portal"
+      ],
+      "replacement": "Lita Orte"
+    },
+    {
+      "entity_id": "str_desert_temple",
+      "canonical": "Desert Temple",
+      "type": "structure",
+      "aliases": [
+        "Desert Temples",
+        "Temple"
+      ],
+      "replacement": "Soax Nuor"
+    },
+    {
+      "entity_id": "str_jungle_temple",
+      "canonical": "Jungle Temple",
+      "type": "structure",
+      "aliases": [
+        "Jungle Temples",
+        "Temple"
+      ],
+      "replacement": "Sovi Vole"
+    },
+    {
+      "entity_id": "str_ocean_ruin",
+      "canonical": "Ocean Ruin",
+      "type": "structure",
+      "aliases": [
+        "Ocean Ruins",
+        "Ruins"
+      ],
+      "replacement": "Orso Onpo"
+    }
+  ],
+  "mechanics": [
+    {
+      "entity_id": "mech_crafting",
+      "canonical": "Crafting",
+      "type": "mechanic",
+      "aliases": [
+        "Craft",
+        "Creating"
+      ],
+      "replacement": "Miri Nuvo"
+    },
+    {
+      "entity_id": "mech_smelting",
+      "canonical": "Smelting",
+      "type": "mechanic",
+      "aliases": [
+        "Furnace Smelting",
+        "Melting"
+      ],
+      "replacement": "Rale Ornu"
+    },
+    {
+      "entity_id": "mech_enchanting",
+      "canonical": "Enchanting",
+      "type": "mechanic",
+      "aliases": [
+        "Enchantment"
+      ],
+      "replacement": "Liri Nuqu"
+    },
+    {
+      "entity_id": "mech_redstone",
+      "canonical": "Redstone",
+      "type": "mechanic",
+      "aliases": [
+        "Redstone Mechanics",
+        "Redstone Circuits"
+      ],
+      "replacement": "Vipo Leli"
+    },
+    {
+      "entity_id": "mech_trading",
+      "canonical": "Trading",
+      "type": "mechanic",
+      "aliases": [
+        "Trade"
+      ],
+      "replacement": "Kaka Axra"
+    },
+    {
+      "entity_id": "mech_farming",
+      "canonical": "Farming",
+      "type": "mechanic",
+      "aliases": [
+        "Agriculture",
+        "Growing"
+      ],
+      "replacement": "Daqu Daka"
+    },
+    {
+      "entity_id": "mech_brewing",
+      "canonical": "Brewing",
+      "type": "mechanic",
+      "aliases": [
+        "Potion Brewing",
+        "Potion Making"
+      ],
+      "replacement": "Pota Elna"
+    },
+    {
+      "entity_id": "mech_breeding",
+      "canonical": "Breeding",
+      "type": "mechanic",
+      "aliases": [
+        "Animal Breeding",
+        "Mating",
+        "Reproduction"
+      ],
+      "replacement": "Elta Mivo"
+    },
+    {
+      "entity_id": "mech_exploration",
+      "canonical": "Exploration",
+      "type": "mechanic",
+      "aliases": [
+        "Travel",
+        "Adventuring"
+      ],
+      "replacement": "Voel Miax"
+    },
+    {
+      "entity_id": "mech_combat",
+      "canonical": "Combat",
+      "type": "mechanic",
+      "aliases": [
+        "Fighting",
+        "Battle"
+      ],
+      "replacement": "Rinu Nuna"
+    }
+  ],
+  "concepts": [
+    {
+      "entity_id": "concept_mob",
+      "canonical": "Mob",
+      "type": "concept",
+      "aliases": [
+        "Mobs"
+      ],
+      "replacement": "Axso Onel"
+    },
+    {
+      "entity_id": "concept_hostile",
+      "canonical": "Hostile Mob",
+      "type": "concept",
+      "aliases": [
+        "Hostile Mobs"
+      ],
+      "replacement": "Miax Tete"
+    },
+    {
+      "entity_id": "concept_neutral",
+      "canonical": "Neutral Mob",
+      "type": "concept",
+      "aliases": [
+        "Neutral Mobs"
+      ],
+      "replacement": "Quli Daor"
+    },
+    {
+      "entity_id": "concept_passive",
+      "canonical": "Passive Mob",
+      "type": "concept",
+      "aliases": [
+        "Passive Mobs"
+      ],
+      "replacement": "Orli Axra"
+    },
+    {
+      "entity_id": "concept_general_mob",
+      "canonical": "Mob",
+      "type": "concept",
+      "aliases": [
+        "Mobs"
+      ],
+      "replacement": "Zivi Vior"
+    },
+    {
+      "entity_id": "concept_java",
+      "canonical": "Java Edition",
+      "type": "concept",
+      "aliases": [],
+      "replacement": "Lequ Axda"
+    },
+    {
+      "entity_id": "concept_bedrock",
+      "canonical": "Bedrock Edition",
+      "type": "concept",
+      "aliases": [],
+      "replacement": "Kaso Onel"
+    }
+  ]
+}
