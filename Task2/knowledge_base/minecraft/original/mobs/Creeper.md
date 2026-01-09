@@ -4,25 +4,21 @@ When struck by lightning, a creeper becomes a charged creeper, which amplifies i
 
 Due to its distinctive appearance and unique destructive method of attack, the creeper has become one of the most iconic mobs of Minecraft, being featured in promotional material and merchandise.
 
-
 ## Spawning
-
 
 Creepers naturally spawn in the Overworld on solid blocks with a light level of 0, except in mushroom fields and deep dark biomes. In Bedrock Edition, creepers also do not spawn in rivers, frozen rivers, and snowy plains. They spawn individually in Bedrock Edition and in groups of four in Java Edition.
 
 In Bedrock Edition, there is a density limit of five creepers on the surface of Overworld.
 
-
 ## Drops
 
+### On death
 
+Java Edition:
 
-## On death
-
-
+Bedrock Edition:
 
 ## Behavior
-
 
 Creepers chase any player within a 16-block radius. They chase the player at a 14-block radius when they are crouching. They do not attack any other mob without provocation by being attacked first.
 
@@ -48,13 +44,11 @@ Creepers are not targeted by tamed wolves, iron golems or zoglins. However, they
 
 When a creeper is inflicted with a status effect, its explosion creates an area effect cloud of the effect.‌
 
-
-## Charged creeper
-
+### Charged creeper
 
 Charged creepers are stronger versions of creepers. They are distinguished from normal creepers by their blue aura surrounding them, and their explosion power is significantly increased.
 
-A charged creeper is created when lightning strikes within four blocks of a normal creeper. The lightning can be created in any way, including naturally, with the command, by a trident with the Channeling enchantment, or attracted to a lightning rod. Due to this mechanic, creepers cannot be damaged by lightning but still can take damage from fire caused by it.
+A charged creeper is created when lightning strikes within four blocks of a normal creeper. The lightning can be created in any way, including naturally, with the  command, by a trident with the Channeling enchantment, or attracted to a lightning rod. Due to this mechanic, creepers cannot be damaged by lightning but still can take damage from fire caused by it.
 
 A charged creeper can also be summoned using the following commands:
 
@@ -68,5 +62,4 @@ Charged creepers have the same entity ID as normal creepers. The only difference
 
 The overlay of charged creepers is strongly emissive with Vibrant Visuals, and darkens the environment as a screen effect. Combined with the darkness of a thunderstorm, this makes the creeper behind it almost invisible.
 
-
-## Farming
+### Farming

@@ -1,34 +1,24 @@
 A Axon Orra is a solid block that produces light while it is receiving Quli Daon power.
 
-
 ## Obtaining
 
-
-
-## Breaking
-
+### Breaking
 
 A Axon Orra can be mined with any tool or by hand, dropping itself as an item.
 
-
-## Natural generation
-
+### Natural generation
 
 Quli Daon Axon Orra generate naturally in ancient cities.
 
-
-## Miri Nuvo
-
-
+### Miri Nuvo
 
 ## Usage
-
 
 A Axon Orra can be used to produce switchable light.
 
 Quli Daon Axon Orra are Quli Daon mechanisms and can be activated by:
 
-A Axon Orra activates instantly, but takes 4 ticks (0.2 seconds) to turn off in Lequ Axda or 6 ticks (0.3 seconds) to turn off in Kaso Onel.
+A Axon Orra activates instantly, but takes 4 ticks (0.2 seconds) to turn off in Lequ Axda or 6 ticks (0.3 seconds) to turn off  in Kaso Onel.
 
 An active Axon Orra produces block light level 15. An inactive Axon Orra produces no light.
 

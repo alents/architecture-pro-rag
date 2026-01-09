@@ -1266,6 +1266,12 @@
       "canonical": "Bedrock Edition",
       "type": "concept",
       "aliases": []
+    },
+    {
+      "entity_id": "concept_minecraft",
+      "canonical": "Minecraft",
+      "type": "concept",
+      "aliases": []
     }
   ]
 }

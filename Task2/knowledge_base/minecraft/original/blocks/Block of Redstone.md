@@ -1,42 +1,28 @@
 A block of redstone, internally known as a redstone block, is a mineral block equivalent to nine redstone dust. It acts as a permanently powered redstone power source that can be pushed by pistons.
 
-
 ## Obtaining
 
-
-
-## Breaking
-
+### Breaking
 
 A block of redstone can be mined using any pickaxe (unlike redstone ore, which requires an iron pickaxe or better). If mined without a pickaxe, a block of redstone drops nothing.
 
-
-## Natural generation
-
+### Natural generation
 
 In each ancient city, 2 blocks of redstone can be found integrated into circuitry within a secret room at the city center.
 
-
-## Crafting
-
-
+### Crafting
 
 ## Usage
 
-
 A block of redstone can be used as a redstone power source and can be crafted back into redstone dust. It can also be used as storage if the player's inventory is full of redstone dust from mining.
 
-
-## Crafting ingredient
-
+### Crafting ingredient
 
 Blocks of redstone can be crafted back into redstone dust, and thus provide compact storage for redstone, like other blocks of materials (block of iron, block of gold, etc.).
 
+### Redstone component
 
-## Redstone component
-
-
-To place a block of redstone, use the control.
+To place a block of redstone, use the  control.
 
 Blocks of redstone are always active and cannot be turned off. A block of redstone:
 

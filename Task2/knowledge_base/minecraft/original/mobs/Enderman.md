@@ -1,42 +1,34 @@
 An enderman is a tall neutral mob found in all three dimensions that drops ender pearls. It becomes hostile to players that damage it or look directly at its face, using its arms to attack. Endermen teleport erratically, as well as away from dangers such as lava, projectiles, and water. They also occasionally pick up and move certain blocks.
 
-
 ## Spawning
-
 
 Endermen can spawn on any solid surface that has at least three empty spaces above, at a light level of 0 in the Overworld and the End, or a light level of 7 or less in the Nether. They are the only mobs that spawn naturally in all three dimensions.
 
-
-## Overworld
-
+### Overworld
 
 Endermen spawn uncommonly in all Overworld biomes except mushroom fields and deep dark. In Bedrock Edition, endermen also do not spawn in rivers, frozen rivers, and snowy plains. They spawn in groups of up to four in Java Edition or up to two in Bedrock Edition.
 
-
-## Nether
-
+### Nether
 
 Endermen spawn in groups of four in Java Edition or individually in Bedrock Edition, rarely in soul sand valleys, uncommonly in Nether wastes, and most commonly in warped forests.
 
-
-## End
-
+### End
 
 Endermen spawn commonly in groups of four anywhere in the End dimension.
 
-
 ## Drops
 
+### On death
 
+Java Edition:
 
-## On death
-
-
+Bedrock Edition:
 
 ## Behavior
 
-
 Endermen can step up one full block without having to jump.
+
+#### Provoking
 
 An enderman is passive until provoked. An enderman is provoked when
 
@@ -44,7 +36,11 @@ In Java Edition, the provocation works similar to a mob's detection range, its r
 
 When provoked, an enderman opens its mouth and makes loud screaming noises. A provoked enderman also starts shaking in Java Edition.
 
+#### Staring
+
 In Java Edition, staring an aggravated enderman in the eyes from within 16 blocks of it paralyzes it, causing it to stop moving as long as the player maintains eye contact. The enderman still displays aggravated behavior, shaking and screaming with its mouth open, and resumes its chase should the player stop looking at it. Moving within four blocks of a paralyzed enderman causes it to teleport away. Unlike the distance to provoke an enderman, the minimum and maximum paralyzing distances are not affected by sneaking or invisibility.
+
+#### Attacking
 
 An enderman runs toward the back of the player to attack, although it ceases if hit by another player or mob.‌ An aggravated enderman runs faster than the normal movement speed and, if the player is at least 16 blocks away from the enderman, often teleports up to 19 blocks horizontally and 22 blocks vertically toward the location of its target every 1.5 to 2 seconds. An enderman is not provoked by a player viewing it through a transparent block or while wearing a carved pumpkin.
 
@@ -56,7 +52,11 @@ In Bedrock Edition, the enderman loses interest after enough time​ of non-inte
 
 Endermen are also aggressive towards endermites and will attack them if they are 64 blocks away or less.
 
+#### Water
+
 Endermen can be damaged by rain, water, splash water bottles, and, in Bedrock Edition, water-filled cauldrons. When contacting any one of these, endermen take 1 damage. In rain, endermen continuously teleport until they find a dry spot or die.
+
+#### Projectiles
 
 Endermen are immune to most projectiles, as they teleport away before being hit.
 
@@ -64,9 +64,7 @@ If an enderman is somehow unable to teleport, throwables like snowballs are abso
 
 Endermen are not immune to the warden's sonic boom ranged attack.
 
-
-## Teleportation
-
+### Teleportation
 
 Endermen teleport when dodging projectiles, when chasing a target, and when taking damage from natural sources, suffocation, and potion effects. They also teleport when hit by a player or mob,‌ when paralyzed and within four blocks of their target,‌ randomly at any time and light level,‌ and when in places with a sky light of 15 and an internal sky light of 12 and not attacking or chasing a target.‌
 
@@ -86,9 +84,7 @@ Endermen always attempt to teleport upon taking damage. Most melee attacks are s
 
 An enderman cannot teleport while it is in a minecart or boat, although in rain and water it attempts to do so, always teleporting back repeatedly until death.
 
-
-## Moving blocks
-
+### Moving blocks
 
 Endermen have the unique ability to pick up, carry, and set down certain blocks, even when angered. Every tick, an enderman has a ⁄20 (5%) chance to select a random block in a 4×3×4 (XYZ) region horizontally centered on the enderman and vertically encompassing it. If the enderman can directly see this block and the block is on the "holdable" list, it picks up the block. An enderman cannot pick up blocks from a completely flat floor unless it is made of non-full blocks such as mud or soul sand. An enderman can still pick up and place blocks while sitting in a boat.
 

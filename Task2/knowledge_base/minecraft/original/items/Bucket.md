@@ -1,26 +1,18 @@
 A bucket is a utility item used to carry water, lava, milk, powder snow, and various aquatic mobs.
 
-
 ## Obtaining
 
+### Crafting
 
-
-## Crafting
-
-
-
-## Generated loot
-
-
+### Generated loot
 
 ## Usage
 
+Empty buckets can be used to "pick up" a water or lava source block by pressing  item on a block of the relevant type. If the empty bucket is part of a stack and the player's inventory is full, the filled bucket drops in front of the player as an item.
 
-Empty buckets can be used to "pick up" a water or lava source block by pressing item on a block of the relevant type. If the empty bucket is part of a stack and the player's inventory is full, the filled bucket drops in front of the player as an item.
+A bucket filled with a source block can then be used to  its source block contents in the empty block next to the side of the block the player is currently looking at, or replacing the block looked at for some replaceable blocks.
 
-A bucket filled with a source block can then be used to its source block contents in the empty block next to the side of the block the player is currently looking at, or replacing the block looked at for some replaceable blocks.
-
-One can press when looking at a cow, mooshroom, or goat to fill a bucket with milk. A bucket full of milk can be emptied only by drinking it or by using it to craft a cake.
+One can press  when looking at a cow, mooshroom, or goat to fill a bucket with milk. A bucket full of milk can be emptied only by drinking it or by using it to craft a cake.
 
 A bucket full of water can be used on a live aquatic mob (cod, salmon, tropical fish, pufferfish, axolotl, or tadpole) to collect the mob in the bucket for transportation to another location. The mob in item form becomes a bucket of aquatic mob.
 

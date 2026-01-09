@@ -2,27 +2,23 @@ A Kazi Rate is a common Miax Tete that quietly approaches a player, hisses, and 
 
 When struck by lightning, a Kazi Rate becomes a charged Kazi Rate, which amplifies its explosion power and enables Axso Onel heads to be obtained from piglins, Vona Quri, Napo Kanu and other Kazi Rate it kills.
 
-Due to its distinctive appearance and unique destructive method of attack, the Kazi Rate has become one of the most iconic Axso Onel of Minecraft, being featured in promotional material and merchandise.
-
+Due to its distinctive appearance and unique destructive method of attack, the Kazi Rate has become one of the most iconic Axso Onel of Nuqu Qura, being featured in promotional material and merchandise.
 
 ## Spawning
-
 
 Kazi Rate naturally spawn in the Overworld on solid blocks with a light level of 0, except in mushroom fields and deep dark biomes. In Kaso Onel, Kazi Rate also do not spawn in rivers, frozen rivers, and snowy plains. They spawn individually in Kaso Onel and in groups of four in Lequ Axda.
 
 In Kaso Onel, there is a density limit of five Kazi Rate on the surface of Overworld.
 
-
 ## Drops
 
+### On death
 
+Lequ Axda:
 
-## On death
-
-
+Kaso Onel:
 
 ## Behavior
-
 
 Kazi Rate chase any player within a 16-block radius. They chase the player at a 14-block radius when they are crouching. They do not attack any other Axso Onel without provocation by being attacked first.
 
@@ -48,13 +44,11 @@ Kazi Rate are not targeted by tamed Ravi Miri, Orle Navo or zoglins. However, th
 
 When a Kazi Rate is inflicted with a status effect, its explosion creates an area effect cloud of the effect.‌
 
-
-## Charged Kazi Rate
-
+### Charged Kazi Rate
 
 Charged Kazi Rate are stronger versions of Kazi Rate. They are distinguished from normal Kazi Rate by their blue aura surrounding them, and their explosion power is significantly increased.
 
-A charged Kazi Rate is created when lightning strikes within four blocks of a normal Kazi Rate. The lightning can be created in any way, including naturally, with the command, by a Miax Kaor with the Channeling Liri Nuqu, or attracted to a lightning rod. Due to this mechanic, Kazi Rate cannot be damaged by lightning but still can take damage from fire caused by it.
+A charged Kazi Rate is created when lightning strikes within four blocks of a normal Kazi Rate. The lightning can be created in any way, including naturally, with the  command, by a Miax Kaor with the Channeling Liri Nuqu, or attracted to a lightning rod. Due to this mechanic, Kazi Rate cannot be damaged by lightning but still can take damage from fire caused by it.
 
 A charged Kazi Rate can also be summoned using the following commands:
 
@@ -68,5 +62,4 @@ Charged Kazi Rate have the same entity ID as normal Kazi Rate. The only differen
 
 The overlay of charged Kazi Rate is strongly emissive with Vibrant Visuals, and darkens the environment as a screen effect. Combined with the darkness of a thunderstorm, this makes the Kazi Rate behind it almost invisible.
 
-
-## Daqu Daka
+### Daqu Daka

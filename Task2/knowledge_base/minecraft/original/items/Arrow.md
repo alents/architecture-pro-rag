@@ -1,16 +1,10 @@
 An arrow serves as ammunition for bows, crossbows, and dispensers. Arrows can be crafted into spectral arrows and tipped arrows to give status effects to players and mobs.
 
-
 ## Obtaining
 
+### Crafting
 
-
-## Crafting
-
-
-
-## Picking up arrows
-
+### Picking up arrows
 
 Arrows shot by players can always be picked up in Creative mode.
 
@@ -20,79 +14,61 @@ Arrows that are stuck in a player cannot be retrieved, and the player does not d
 
 After a tipped arrow has been in the ground for 600 game ticks (30 seconds) or more, it becomes a regular arrow and can be picked up as one.
 
+### Mob loot
 
-## Mob loot
+Java Edition:
 
+Bedrock Edition:
 
+### Generated loot
 
-## Generated loot
+### Trading
 
-
-
-## Trading
-
-
-
-## Villager gifts
-
+### Villager gifts
 
 In Java Edition, any regular or tipped arrow (except for Luck and Bad Luck arrows) can be obtained as a reward item from fletcher villagers when the player has the Hero of the Village status effect.
 
-
-## Bartering
-
+### Bartering
 
 In Bedrock Edition, arrows can be obtained through bartering with piglins, and have a ~8.53% (⁄469) chance to give the player 6-12 arrows.
 
-
 ## Usage
 
+### Trading
 
-
-## Trading
-
-
-
-## Crafting ingredient
-
+### Crafting ingredient
 
 Arrows can be used to craft the two variants of arrows, spectral arrows and tipped arrows.
 
-
-## Cauldrons
-
+### Cauldrons
 
 In Bedrock Edition, arrows can be used on cauldrons that contain potions to create tipped arrows.
 
-
 ## Behavior
 
-
-
-## Spawning
-
+### Spawning
 
 An arrow entity spawns when an arrow item is shot out of a bow, crossbow, dispenser, or a bow- or crossbow-wielding mob. Arrow entities spawn with a starting velocity calculated using the following process:
 
 Because crossbows shoot slightly faster arrows than bows but have the same inaccuracy, crossbows are actually more accurate because their randomness is smaller in proportion to their total velocity.
 
+#### Critical arrow
+
 Arrows fired by players from crossbows (or bows at critical charge) leave a trail of crit particles behind them. Critical arrows deal random damage, between 6 and 11 for bows at critical charge, and between 7 and 11 for crossbows.
 
-
-## Movement
-
+### Movement
 
 An arrow entity follows this list of steps in order when calculating its movement each game tick:
 
 The arrow movement (when not stuck in a block) can be solved as a recurrence relation to obtain the following formulas:
 
+Vt→=0.99t⋅(V0→+[050])−[050]
+
 Pt→=P0→+100⋅(1−0.99t)⋅(V0→+[050])−[05t0]
 
 Where Vt→ is the velocity at tick t and Pt→ is the position at tick t. These formulas can quickly calculate the position and velocity at a future tick t given an initial position and velocity. To make them work for arrows in water instead, change 0.99 with 0.6 and 100 with 2.5.
 
-
-## Damage
-
+### Damage
 
 The damage an arrow inflicts on an entity depends on the damage NBT tag, the crit NBT tag, and the arrow's speed. However, in Bedrock Edition, arrows shot from a dispenser do not scale damage with speed.
 
@@ -100,11 +76,9 @@ The damage NBT tag is determined by the item that shot it: It is 2 for everythin
 
 The crit NBT tag is given to all arrows shot out of crossbows or fully charged bows.
 
-The damage inflicted on an entity is damage NBT tag ⋅ speed, rounded up to a whole number. If the arrow has the crit NBT tag, it does an additional random amount of damage between 0 and damage2+2.
+The damage inflicted on an entity is damage NBT tag ⋅ speed, rounded up to a whole number. If the arrow has the crit NBT tag, it does an additional random amount of damage between 0 and damage2+2.
 
-
-## Common properties
-
+### Common properties
 
 Arrows shot from a bow with the Flame enchantment, or shot through lava or fire, catch on fire and show an appropriate animation until they pass through water or rain. They can set other entities they hit on fire for up to 5 seconds (inflicting up to 4 of fire damage), as well as ignite TNT, candles, and campfires.
 
@@ -118,10 +92,10 @@ An arrow shot at a chorus flower or decorated pot breaks the block; a chorus flo
 
 Arrows stuck in blocks drop to the ground in a sharp arc if their supporting blocks are destroyed. Such arrows can still damage entities.
 
+#### Redstone circuits
+
 An arrow can activate a wooden button, wooden pressure plate, a tripwire, or a target. An arrow continues to power these blocks until it is removed, either due to despawning, or being picked up. Target blocks emit a redstone pulse for one second, as opposed to the static depressed state of the other switches. Non-wooden switches are not affected by arrows.
 
-
-## Mobs immune to arrows
-
+### Mobs immune to arrows
 
 A few mobs cannot be shot using an arrow, because the arrow either disappears or it gets deflected. This includes:

@@ -50,13 +50,11 @@ def _get_doc_text(doc_path):
 
 def chunk_docs(base_path, doc_rel_paths, category):
     text_splitter = RecursiveCharacterTextSplitter(
-        chunk_size=700,
-        chunk_overlap=160,
+        chunk_size=600,
+        chunk_overlap=120,
         length_function=_count_tokens,
         separators=[
-            "\n\n",
-            "\n"
-        ],
+            "\n\n"],
         add_start_index=False
     )
 

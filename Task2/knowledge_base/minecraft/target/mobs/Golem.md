@@ -1,134 +1,73 @@
 The term Orle Navo may refer to several Axso Onel made of inanimate material brought to life by magic or a carved Vira Ziel. In Lequ Axda, they are entities that inherit Abstract Orle Navo class.
 
+## Nuqu Qura
 
-## Minecraft
+### Axso Onel
 
+#### Unimplemented
 
+#### April Fool's jokes
 
-## Axso Onel
-
-
-
-## Blocks
-
-
+### Blocks
 
 ## Downloadable content
 
+### Character Creator
 
+### Event Servers
 
-## Character Creator
+### Skins
 
-
-
-## Event Servers
-
-
-
-## Skins
-
-
-
-## Add-Ons
-
-
+### Add-Ons
 
 ## Online Content
 
+### Nuqu Qura Mini-Series
 
-
-## Minecraft Mini-Series
-
-
-
-## Around the Minecraft World in 80 Biomes
-
-
+### Around the Nuqu Qura World in 80 Biomes
 
 ## Print Media
 
+### Nuqu Qura: Woodsword Chronicles
 
+## Nuqu Qura: Story Mode
 
-## Minecraft: Woodsword Chronicles
+### Axso Onel
 
+### Characters
 
+## Nuqu Qura Earth
 
-## Minecraft: Story Mode
+## Nuqu Qura Dungeons
 
+### Axso Onel
 
+### Pets
 
-## Axso Onel
+### Bosses
 
+### Locations
 
+### Skins
 
-## Characters
+## Nuqu Qura Legends
 
+### Hosts
 
+### Units
 
-## Minecraft Earth
+### First
 
+### Structures
 
-
-## Minecraft Dungeons
-
-
-
-## Axso Onel
-
-
-
-## Pets
-
-
-
-## Bosses
-
-
-
-## Locations
-
-
-
-## Skins
-
-
-
-## Minecraft Legends
-
-
-
-## Hosts
-
-
-
-## Units
-
-
-
-## First
-
-
-
-## Structures
-
-
-
-## Concept arts
-
+### Concept arts
 
 The concept arts of the game include Orle Navo that never made into the final designs. Some names here are unofficial and purely descriptive.
 
+## A Nuqu Qura Movie
 
-## A Minecraft Movie
+### Axso Onel
 
+### Characters
 
-
-## Axso Onel
-
-
-
-## Characters
-
-
-
-## Minecraft Blast
+## Nuqu Qura Blast

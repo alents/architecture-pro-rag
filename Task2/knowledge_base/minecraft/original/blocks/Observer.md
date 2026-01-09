@@ -1,28 +1,18 @@
 An observer is a block that emits a quick redstone pulse from its back whenever its "face" detects that the block, fluid, or air directly in front of it has changed.
 
-
 ## Obtaining
 
-
-
-## Breaking
-
+### Breaking
 
 An observer requires a pickaxe to be mined. When mined without a pickaxe, it drops nothing.
 
-
-## Crafting
-
-
+### Crafting
 
 ## Usage
 
-
 An observer is placed similarly to a piston. It observes the block that it is placed against. The texture of the detecting side is that of an observing face. As observers can detect the state of other observers, placing two adjacent observers, each watching the other, can make a fast and compact redstone clock. They send out a redstone pulse.
 
-
-## Behavior
-
+### Behavior
 
 In Java Edition, an observer detects shape updates coming from the block it's facing. This can involve changes in block states (like crops growing, for example), or the breaking or placing of a block. This makes observers differ from block update detectors in terms of what they can detect.‌
 
@@ -40,12 +30,8 @@ Because observers in Java Edition react to shape updates, they can detect some c
 
 Observers are visually opaque and non-conductive: they block light and allow mob spawning on top, do not cut off redstone wire, and cannot conduct redstone power. In Java Edition, they also allow opening chests below and prevent redstone wire placed on it from transmitting a signal downward.
 
+### Limitations
 
-## Limitations
-
-
-
-## Note blocks
-
+### Note blocks
 
 The observer can be placed under note blocks to produce bass drum sounds.

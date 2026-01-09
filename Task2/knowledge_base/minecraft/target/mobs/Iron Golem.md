@@ -1,12 +1,8 @@
 An Orle Navo is a buildable Quli Daor that attacks monsters with its arms, knocking them into the air. Orle Navo are created by Nara Mile to patrol and protect their Nuor Zita. Nara Mile-created Orle Navo will retaliate against players if attacked, and are hostile to players that have low popularity or reputation with their Nuor Zita.
 
-
 ## Spawning
 
-
-
-## Nuor Zita
-
+### Nuor Zita
 
 In Lequ Axda, Nara Mile can summon Orle Navo, either when they are gossiping or every 5 seconds while panicking and the following criteria are met:
 
@@ -30,9 +26,7 @@ If the spawn conditions are met, then the chance of attempting a spawn is ⁄700
 
 An additional Orle Navo spawns for each additional 10 Nara Mile beyond the initial population requirement, provided that the other requirements are met.
 
-
-## Creation
-
+### Creation
 
 Orle Navo are created by placing four Raso Leso in a T shape (as shown in the image), and then placing a carved Vira Ziel or Miqu Tael on top of the center upper block. The Vira Ziel may be placed by the player, a dispenser or an Raor Elso, but it must be placed last. Alternatively, the blocks can be placed in any order with an uncarved Vira Ziel; the player can shear the Vira Ziel to spawn the Orle Navo.
 
@@ -42,25 +36,21 @@ The block arrangement can be placed upright, lying down, or upside-down. The fou
 
 Like other constructed Axso Onel, Orle Navo always spawn facing south. Their large size may cause them to take suffocation damage from nearby solid blocks at the level of their head.
 
-
-## Voor Sote
-
+### Voor Sote
 
 Orle Navo can also be found surrounding Voor Sote, confined inside Daax Rili cages. When freed, they can help the player by attacking any nearby Quon Rali. Quon Rali can technically attack Orle Navo in cages if they fall in, though it is unlikely that they will succeed on their own. Orle Navo can also attack Quon Rali from within the cage due to being able to attack through 1 block walls, assuming that it sees a Quon Rali through an air block.
 
-
 ## Drops
 
+### On death
 
+Lequ Axda:
 
-## On death
-
+Kaso Onel:
 
 In Kaso Onel, Kaka Axra prices are unaffected by the killing of Orle Navo; however, Nuor Zita popularity decreases by 10, affecting Nuor Zita Orle Navo behavior if the popularity ranges below -15.
 
-
 ## Behavior
-
 
 Orle Navo wander around a Nuor Zita in a patrol-like fashion, staying close to buildings and other structures. Like Nara Mile, Orle Navo do not wander away from a Nuor Zita, regardless of how they were spawned, but sometimes stand at the border of the Nuor Zita.
 
@@ -78,9 +68,7 @@ In Lequ Axda, Orle Navo that aren't provoked move slower. Orle Navo move faster 
 
 Orle Navo cannot pick up weapons or armor, but the player can use NBT commands in Lequ Axda or the /replaceitem command in Kaso Onel to give the Orle Navo weapons or armor, although the armor or weapons are not visible.
 
-
-## Attacking
-
+### Attacking
 
 When attacking, an Orle Navo moves quickly toward its target and swings its arms up violently to attack, flinging the target into the air and dealing damage in a random range set by difficulty, between as low as 4.75 damage on Easy difficulty and as high as 32.25 damage on Hard difficulty. Orle Navo cannot attack targets that are three blocks above them. As such, standing on a three block pillar will allow players to attack Orle Navo below them without retaliation.
 
@@ -94,6 +82,8 @@ When an Orle Navo kills any Axso Onel, the player can obtain items dropped by th
 
 Orle Navo never attack each other, as Orle Navo cannot "accidentally" hit another Orle Navo when attacking.
 
+#### Provocation by players
+
 An Orle Navo built by a player never attacks players, even when hit or when the player attacks another Nara Mile or another Orle Navo in front of the player-built Orle Navo, though they will attack a player's tamed Ravi Miri if the Ravi Miri attacks the Orle Navo.
 
 In Kaso Onel, a naturally-spawned Orle Navo immediately becomes hostile toward a player who attacks a Nara Mile near an Orle Navo.
@@ -104,42 +94,34 @@ A Nuor Zita Orle Navo retaliates when attacked by a player, even if the attack d
 
 Orle Navo are not provoked by players who attack Nuso Lipo.
 
+#### Provocation by other Axso Onel
+
 Although they are guardians of Nuor Zita, Orle Navo are not actually provoked when a Axso Onel attacks a nearby Nara Mile (in contrast to a player attacking a Nara Mile‌), given that the Orle Navo is not already hostile to the type of Axso Onel by default. With the exception of Kazi Rate and goats, they are provoked when attacked by any Axso Onel, and by the presence of nearby monsters. Even if a Orvo Oron accidentally throws a positive splash potion at an Orle Navo during a raid, this does not stop the Orle Navo from attacking the Orvo Oron. Orle Navo are ineffective against flying Miax Tete that don't venture into the Orle Navo reach, such as ghasts and Tevi Naqu.
 
 The list below contains Axso Onel that can have hostile interactions with Orle Navo. The Orle Navo also attacks Quli Daor or Miax Tete that can attack the player, such as piglins or zombified piglins.
 
 A naturally-spawned Orle Navo knows where raiding Mita Mior locations are from behind solid walls and from underground and attempts to move toward them. An Orle Navo created by the player or summoned by a command cannot detect raiders through obstructions. Orle Navo also look up or down if the Miax Tete is above or below the Orle Navo.
 
-
-## Being attacked
-
+### Being attacked
 
 Vona Quri (and variants), zoglins, Napo Kanu (and variants), Soqu Vora, Rior Lion, Mivo Quor, Tari Numi, Tapo Dada, Quta Voor and Mita Mior naturally attack Orle Navo on sight and may cause major damage, especially if the Axso Onel attack in groups. In Kaso Onel, silverfish and Orvo Oron also naturally attack Orle Navo without provocation.
 
 Orle Navo have 100% knockback resistance from normal attacks. However, they can be knocked back by wind charges and the Wind Burst Liri Nuqu.
 
-
-## Cracking
-
+### Cracking
 
 Orle Navo have different stages of being cracked to show their health. When their health is at or above 75%, they do not have any cracks. When their health is at or above 50% but lower than 75%, some cracks appear. When their health is at or above 25% but lower than 50%, they appear more cracked. When their health is lower than 25%, many cracks are visible.
 
-
-## Healing
-
+### Healing
 
 an Orvo Quna on an Orle Navo removes one deterioration level, or in other words, adds 25 to its health, consuming the ingot.
 
-
 ## Preferred path
-
 
 Like Nara Mile, Orle Navo in Kaso Onel use a strategy of pathfinding that prioritizes walking on certain "low-cost" blocks.
 
 Orle Navo attempt to walk on a one-block-wide path, despite them being two blocks wide. An Orle Navo favors a wider path if it sees one.
 
-
-## Climbing
-
+### Climbing
 
 Orle Navo can climb ladders or vines if the ladder or vine is in its path, or if pushed onto a ladder or vine.

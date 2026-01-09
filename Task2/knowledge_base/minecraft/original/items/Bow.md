@@ -1,22 +1,14 @@
-A bow is a ranged weapon that can fire arrows and arrow variants. The damage and range of fired arrows depends on how long the was held before releasing.
-
+A bow is a ranged weapon that can fire arrows and arrow variants. The damage and range of fired arrows depends on how long the  was held before releasing.
 
 ## Obtaining
 
+### Crafting
 
+### Generated loot
 
-## Crafting
+### Mob loot
 
-
-
-## Generated loot
-
-
-
-## Mob loot
-
-
-Skeletons, strays, bogged and illusioners
+#### Skeletons, strays, bogged and illusioners
 
 Skeletons, strays, bogged and illusioners‌ have an 8.5% chance of dropping a normal or enchanted bow on death when killed by a player or a tamed wolf.
 
@@ -26,21 +18,15 @@ The chance of being enchanted depends on the difficulty level, but the random en
 
 Bows of skeleton horsemen are always enchanted at a random level from 5 to 23. The exact level depends on regional difficulty, as on Easy it is always a level-5 enchantment.
 
+### Trading
 
-## Trading
+### Fishing
 
-
-
-## Fishing
-
-
-Enchanted bows are obtainable through fishing, with a 0.8% chance per attempt. See fishing for more details. When caught, the bow may be damaged and contain random enchantments equivalent to a level 30 enchantment from an enchanting table, including treasure enchantments like Mending.
-
+Enchanted bows are obtainable through fishing, with a 0.8% chance per attempt. See fishing for more details.  When caught, the bow may be damaged and contain random enchantments equivalent to a level 30 enchantment from an enchanting table, including treasure enchantments like Mending.
 
 ## Usage
 
-
-Bows can be drawn back by them. The player must have at least one arrow in their inventory or be in Creative mode in order to use a bow. When drawing a bow, the display zooms in slightly. Charging the bow to critical charge causes it to visually bob up and down, and causes the fired arrow to have a trail of critical hit particles. Releasing the button shoots an arrow. Drawing a bow can be canceled by switching to another hotbar slot while holding use. Arrows shot by bows are blocked by shields.
+Bows can be drawn back by  them. The player must have at least one arrow in their inventory or be in Creative mode in order to use a bow. When drawing a bow, the display zooms in slightly. Charging the bow to critical charge causes it to visually bob up and down, and causes the fired arrow to have a trail of critical hit particles. Releasing the button shoots an arrow. Drawing a bow can be canceled by switching to another hotbar slot while holding use. Arrows shot by bows are blocked by shields.
 
 While the bow is being charged or remains fully charged, the player is forced to move at sneaking speed, unless they are riding a horse, minecart or boat, or flying with elytra. When an arrow hits another player, the player that fired the arrow will hear a high-pitched "ding" sound to indicate the successful shot.‌ Fired arrows are not affected by the Strength or Weakness effects.
 
@@ -48,37 +34,29 @@ Shots at critical charge deal (3x2)+2 damage, where x is the damage after any en
 
 A few mobs cannot be shot using an arrow, because the arrow either disappears or it gets deflected. This includes:
 
+### Statistics
 
-## Statistics
+### Crafting ingredient
 
+### Repairing
 
+#### Combining
 
-## Crafting ingredient
-
-
-
-## Repairing
-
+#### Unit repair
 
 A bow can be combined with another bow in an anvil, preserving the enchantments of both.
 
-
-## Enchantments
-
+### Enchantments
 
 Bows can receive several different enchantments and have a base enchantability of 1. Bow enchantments have no effect on arrow speed or the distance it travels. In Bedrock Edition if a bow is enchanted with any level 1 enchantment, it always gets Power I.
 
 A bow cannot be enchanted with Multishot in survival mode. However, when using commands to apply Multishot, the enchantment behaves as expected, allowing the bow to fire more arrows at once.
 
-
-## Fuel
-
+### Fuel
 
 A bow can be used as fuel in furnaces, smelting 1.5 items per bow in Java Edition or 1 item per bow in Bedrock Edition.
 
-
 ## Arrows
-
 
 As in real life, a flying arrow in Minecraft is affected by gravity. Its vertical speed is modified by one block downward every second, resulting in a parabolic flight path. An arrow slows down if shot through water, reducing its damage to near zero unless brought back into the air or otherwise given momentum.‌
 

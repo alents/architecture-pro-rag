@@ -1,26 +1,18 @@
 Skeletons are common undead type of hostile mobs that perform ranged attacks with a bow, shooting arrows from a distance. They are most commonly found in the Overworld at night or in dark locations, but they also occasionally spawn in the Nether in Nether fortresses and soul sand valleys. They are an important source of bones and arrows, which they drop when killed.
 
-
 ## Spawning
-
 
 Skeletons may spawn in the Overworld in groups of four‌ or 1-2‌ above solid blocks at a light level of 0, except in mushroom fields, deep dark biomes, and naturally in trial chambers.
 
-
-## Spider jockeys
-
+### Spider jockeys
 
 Spiders and cave spiders‌ have a 1% chance to spawn with a skeleton riding them, creating a spider jockey.
 
-
-## Skeleton horse traps during thunderstorms
-
+### Skeleton horse traps during thunderstorms
 
 Four skeleton horsemen spawn when a skeleton horse trap is triggered, typically during a thunderstorm. The skeletons ride on skeleton horses and are equipped with enchanted bows and iron helmets. In Java Edition, they have damage immunity for 3 seconds after spawning.
 
-
-## In the Nether
-
+### In the Nether
 
 Skeletons spawn commonly in soul sand valley biomes in groups of 4‌ or 1-2‌. However, due to the spawn cost system. skeletons have a lower population density in soul sand valleys than zombified piglins have in Nether wastes (i.e. there are much fewer skeletons in a given area).
 
@@ -28,39 +20,31 @@ In Nether fortresses, there is a 20% chance that a skeleton spawns in place of a
 
 Skeletons in the Nether spawn at the light level of 7 and below.
 
-
-## Monster spawners
-
+### Monster spawners
 
 Skeletons spawn from 25% of the monster spawners found in monster rooms.
 
-
-## Trial spawners
-
+### Trial spawners
 
 Regular skeletons have a ⁄3 chance to be selected as the "ranged" mob for trial spawners in trial chambers.
 
-
-## Variants
-
+### Variants
 
 Many skeletons are also replaced by their variants, strays in snowy biomes, parched in desert biomes, bogged in swamp and mangrove swamp biomes, and wither skeletons in Nether fortress structures in the Nether.
 
-
 ## Drops
 
+### On death
 
+Java Edition:
 
-## On death
-
+Bedrock Edition:
 
 A skeleton always drops any equipment it picked up. A skeleton also has a random chance to drop each piece of naturally spawned equipment, including its bow, if it is killed by a player or tamed wolf. The chance to drop a naturally spawned piece of equipment is 8.5% without Looting, 9.5% with Looting I, 10.5% with Looting II, and 11.5% with Looting III.
 
 Skeletons drop 5 experience points when killed by a player or tamed wolf, and an additional 1–3 for each piece of naturally spawned equipment, including their bow. The random amount dropped by each piece is independent of the amounts dropped by the other pieces.
 
-
 ## Behavior
-
 
 Skeletons chase players, baby turtles, and iron golems they see within 16 blocks, climbing stairs or ladders, navigating mazes and traversing other complex obstacles to get within shooting range. Despite being associated to iron golems, villagers and wandering traders are ignored by skeletons. However, a skeleton can retaliate if a firework rocket set by a villager hits it.
 
@@ -84,9 +68,7 @@ A skeleton holding a tipped arrow or spectral arrow in its off-hand always shoot
 
 If a skeleton kills a creeper, the creeper drops a music disc, randomly selected from 13, cat, blocks, chirp, far, mall, mellohi, stal, strad, ward, 11, and wait.
 
-
-## Sunlight
-
+### Sunlight
 
 When the moon can no longer be seen (Dawn) and the sun is above 15°, skeletons can burn. Burning is suppressed when the skeleton is:
 
@@ -94,15 +76,11 @@ Transparent and translucent blocks, including glass and ice, do not prevent them
 
 Unlike zombies, skeletons seek out shelter during the day, and remain under it while attacking.
 
-
-## Mob type
-
+### Mob type
 
 Being an undead mob, they are:
 
-
-## Geared skeletons
-
+### Geared skeletons
 
 Some spawned skeletons have the ability to pick up dropped items from the ground. Unlike zombies, however, they pick up only weapons or armor. If a picked up item is armor, a carved pumpkin or a mob head, a skeleton equips itself with the item. If the picked up item is a weapon, the skeleton uses the item as a melee weapon. In Bedrock Edition, skeletons can also pick up and equip illager banners worn in their chest slot.
 
@@ -117,6 +95,8 @@ If a skeleton does spawn with an armor, the order in which they receive armor pi
 The chances of it being of a particular material are:
 
 In Java Edition, a skeleton's armor does not lose durability upon taking damage. Helmets (not blocks like carved pumpkins) on skeletons can break if the skeleton is exposed to daylight. In Bedrock Edition, any armor piece is damaged as if the player is wearing it.
+
+#### Pickup mechanics
 
 When picking up items, skeletons prefer weapons that deal more damage without considering enchantments. They also prefer items with NBT data over those without, and weapons that are less damaged.
 

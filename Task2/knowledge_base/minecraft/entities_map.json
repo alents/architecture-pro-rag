@@ -1419,6 +1419,13 @@
       "type": "concept",
       "aliases": [],
       "replacement": "Kaso Onel"
+    },
+    {
+      "entity_id": "concept_minecraft",
+      "canonical": "Minecraft",
+      "type": "concept",
+      "aliases": [],
+      "replacement": "Nuqu Qura"
     }
   ]
 }

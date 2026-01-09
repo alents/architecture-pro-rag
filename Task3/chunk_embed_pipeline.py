@@ -27,7 +27,7 @@ def get_rel_path(full_path, marker):
     return str(tail)
 
 # Инициализация векторной БД
-chroma_client = PersistentClient(path="chroma_store")
+chroma_client = PersistentClient(path="../chroma_store")
 collection = chroma_client.get_or_create_collection(
     name="minecraft_corpus",
     metadata={"hnsw:space": "cosine"}

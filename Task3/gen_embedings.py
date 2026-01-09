@@ -1,38 +1,14 @@
-from sentence_transformers import SentenceTransformer
-import numpy as np
 from typing import List, Dict
+from embedding_model import LocalBGEEncoder
 
-# загрузка модели
-#model_name = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
-model_name = "BAAI/bge-base-en-v1.5"
-model = SentenceTransformer(model_name)
-
-def _generate_embeddings(
-        texts: List[str],
-        batch_size: int = 32,
-        normalize: bool = True
-) -> np.ndarray:
-    """
-    Получить эмбеддинги для списка текстов.
-    texts: список текстов
-    batch_size: размер батча
-    normalize: если True, нормализовать эмбеддинг (L2)
-    """
-    embeddings = model.encode(
-        texts,
-        batch_size=batch_size,
-        show_progress_bar=True,
-        convert_to_numpy=True,
-        normalize_embeddings=normalize
-    )
-    return embeddings
+encoder = LocalBGEEncoder()
 
 def generate_embeddings(chunked_docs):
     # извлекаем тексты чанков
     chunk_texts = [doc["text"] for doc in chunked_docs]
 
     # генерируем эмбеддинги
-    chunk_embeddings = _generate_embeddings(chunk_texts, batch_size=16)
+    chunk_embeddings = encoder.generate_embeddings(chunk_texts, batch_size=16)
 
     # проверим размерность
     print(chunk_embeddings.shape)  # ожидаем (N, 768)

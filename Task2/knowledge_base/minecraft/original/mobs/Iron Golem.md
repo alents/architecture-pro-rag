@@ -1,12 +1,8 @@
 An iron golem is a buildable neutral mob that attacks monsters with its arms, knocking them into the air. Iron golems are created by villagers to patrol and protect their villages. Villager-created iron golems will retaliate against players if attacked, and are hostile to players that have low popularity or reputation with their village.
 
-
 ## Spawning
 
-
-
-## Villages
-
+### Villages
 
 In Java Edition, villagers can summon iron golems, either when they are gossiping or every 5 seconds while panicking and the following criteria are met:
 
@@ -30,9 +26,7 @@ If the spawn conditions are met, then the chance of attempting a spawn is ⁄700
 
 An additional iron golem spawns for each additional 10 villagers beyond the initial population requirement, provided that the other requirements are met.
 
-
-## Creation
-
+### Creation
 
 Iron golems are created by placing four iron blocks in a T shape (as shown in the image), and then placing a carved pumpkin or jack o'lantern on top of the center upper block. The pumpkin may be placed by the player, a dispenser or an enderman, but it must be placed last. Alternatively, the blocks can be placed in any order with an uncarved pumpkin; the player can shear the pumpkin to spawn the golem.
 
@@ -42,25 +36,21 @@ The block arrangement can be placed upright, lying down, or upside-down. The fou
 
 Like other constructed mobs, iron golems always spawn facing south. Their large size may cause them to take suffocation damage from nearby solid blocks at the level of their head.
 
-
-## Pillager outposts
-
+### Pillager outposts
 
 Iron golems can also be found surrounding pillager outposts, confined inside dark oak cages. When freed, they can help the player by attacking any nearby pillagers. Pillagers can technically attack iron golems in cages if they fall in, though it is unlikely that they will succeed on their own. Iron golems can also attack pillagers from within the cage due to being able to attack through 1 block walls, assuming that it sees a pillager through an air block.
 
-
 ## Drops
 
+### On death
 
+Java Edition:
 
-## On death
-
+Bedrock Edition:
 
 In Bedrock Edition, trading prices are unaffected by the killing of iron golems; however, village popularity decreases by 10, affecting village iron golem behavior if the popularity ranges below -15.
 
-
 ## Behavior
-
 
 Iron golems wander around a village in a patrol-like fashion, staying close to buildings and other structures. Like villagers, iron golems do not wander away from a village, regardless of how they were spawned, but sometimes stand at the border of the village.
 
@@ -78,9 +68,7 @@ In Java Edition, Iron golems that aren't provoked move slower. Iron golems move 
 
 Iron golems cannot pick up weapons or armor, but the player can use NBT commands in Java Edition or the /replaceitem command in Bedrock Edition to give the iron golem weapons or armor, although the armor or weapons are not visible.
 
-
-## Attacking
-
+### Attacking
 
 When attacking, an iron golem moves quickly toward its target and swings its arms up violently to attack, flinging the target into the air and dealing damage in a random range set by difficulty, between as low as 4.75 damage on Easy difficulty and as high as 32.25 damage on Hard difficulty. Iron golems cannot attack targets that are three blocks above them. As such, standing on a three block pillar will allow players to attack golems below them without retaliation.
 
@@ -94,6 +82,8 @@ When an iron golem kills any mob, the player can obtain items dropped by the mob
 
 Iron golems never attack each other, as iron golems cannot "accidentally" hit another iron golem when attacking.
 
+#### Provocation by players
+
 An iron golem built by a player never attacks players, even when hit or when the player attacks another villager or another golem in front of the player-built golem, though they will attack a player's tamed wolf if the wolf attacks the golem.
 
 In Bedrock Edition, a naturally-spawned iron golem immediately becomes hostile toward a player who attacks a villager near an iron golem.
@@ -104,42 +94,34 @@ A village iron golem retaliates when attacked by a player, even if the attack de
 
 Iron golems are not provoked by players who attack wandering traders.
 
+#### Provocation by other mobs
+
 Although they are guardians of villages, iron golems are not actually provoked when a mob attacks a nearby villager (in contrast to a player attacking a villager‌), given that the iron golem is not already hostile to the type of mob by default. With the exception of creepers and goats, they are provoked when attacked by any mob, and by the presence of nearby monsters. Even if a witch accidentally throws a positive splash potion at an iron golem during a raid, this does not stop the iron golem from attacking the witch. Iron golems are ineffective against flying hostile mobs that don't venture into the iron golem's reach, such as ghasts and phantoms.
 
 The list below contains mobs that can have hostile interactions with iron golems. The iron golem also attacks neutral mobs or hostile mobs that can attack the player, such as piglins or zombified piglins.
 
 A naturally-spawned iron golem knows where raiding illager locations are from behind solid walls and from underground and attempts to move toward them. An iron golem created by the player or summoned by a command cannot detect raiders through obstructions. Iron golems also look up or down if the hostile mob is above or below the iron golem.
 
-
-## Being attacked
-
+### Being attacked
 
 Zombies (and variants), zoglins, skeletons (and variants), spiders, cave spiders, slimes, magma cubes, withers, ravagers and illagers naturally attack iron golems on sight and may cause major damage, especially if the mobs attack in groups. In Bedrock Edition, silverfish and witches also naturally attack iron golems without provocation.
 
 Iron golems have 100% knockback resistance from normal attacks. However, they can be knocked back by wind charges and the Wind Burst enchantment.
 
-
-## Cracking
-
+### Cracking
 
 Iron golems have different stages of being cracked to show their health. When their health is at or above 75%, they do not have any cracks. When their health is at or above 50% but lower than 75%, some cracks appear. When their health is at or above 25% but lower than 50%, they appear more cracked. When their health is lower than 25%, many cracks are visible.
 
-
-## Healing
-
+### Healing
 
 an iron ingot on an iron golem removes one deterioration level, or in other words, adds 25 to its health, consuming the ingot.
 
-
 ## Preferred path
-
 
 Like villagers, iron golems in Bedrock Edition use a strategy of pathfinding that prioritizes walking on certain "low-cost" blocks.
 
 Iron golems attempt to walk on a one-block-wide path, despite them being two blocks wide. An iron golem favors a wider path if it sees one.
 
-
-## Climbing
-
+### Climbing
 
 Iron golems can climb ladders or vines if the ladder or vine is in its path, or if pushed onto a ladder or vine.

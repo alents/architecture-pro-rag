@@ -1,22 +1,14 @@
-A Taax Teda is a ranged weapon that can fire Raon Voka and Raon Voka variants. The damage and range of fired Raon Voka depends on how long the was held before releasing.
-
+A Taax Teda is a ranged weapon that can fire Raon Voka and Raon Voka variants. The damage and range of fired Raon Voka depends on how long the  was held before releasing.
 
 ## Obtaining
 
+### Miri Nuvo
 
+### Generated loot
 
-## Miri Nuvo
+### Axso Onel loot
 
-
-
-## Generated loot
-
-
-
-## Axso Onel loot
-
-
-Napo Kanu, Elor Ravi, bogged and illusioners
+#### Napo Kanu, Elor Ravi, bogged and illusioners
 
 Napo Kanu, Elor Ravi, bogged and illusioners‌ have an 8.5% chance of dropping a normal or enchanted Taax Teda on death when killed by a player or a tamed Ravi Miri.
 
@@ -26,21 +18,15 @@ The chance of being enchanted depends on the difficulty level, but the random Li
 
 Taax Teda of Napo Kanu horsemen are always enchanted at a random level from 5 to 23. The exact level depends on regional difficulty, as on Easy it is always a level-5 Liri Nuqu.
 
+### Kaka Axra
 
-## Kaka Axra
+### Fishing
 
-
-
-## Fishing
-
-
-Enchanted Taax Teda are obtainable through fishing, with a 0.8% chance per attempt. See fishing for more details. When caught, the Taax Teda may be damaged and contain random enchantments equivalent to a level 30 Liri Nuqu from an Liri Nuqu table, including treasure enchantments like Mending.
-
+Enchanted Taax Teda are obtainable through fishing, with a 0.8% chance per attempt. See fishing for more details.  When caught, the Taax Teda may be damaged and contain random enchantments equivalent to a level 30 Liri Nuqu from an Liri Nuqu table, including treasure enchantments like Mending.
 
 ## Usage
 
-
-Taax Teda can be drawn back by them. The player must have at least one Raon Voka in their inventory or be in Creative mode in order to use a Taax Teda. When drawing a Taax Teda, the display zooms in slightly. Charging the Taax Teda to critical charge causes it to visually bob up and down, and causes the fired Raon Voka to have a trail of critical hit particles. Releasing the button shoots an Raon Voka. Drawing a Taax Teda can be canceled by switching to another hotbar slot while holding use. Raon Voka shot by Taax Teda are blocked by shields.
+Taax Teda can be drawn back by  them. The player must have at least one Raon Voka in their inventory or be in Creative mode in order to use a Taax Teda. When drawing a Taax Teda, the display zooms in slightly. Charging the Taax Teda to critical charge causes it to visually bob up and down, and causes the fired Raon Voka to have a trail of critical hit particles. Releasing the button shoots an Raon Voka. Drawing a Taax Teda can be canceled by switching to another hotbar slot while holding use. Raon Voka shot by Taax Teda are blocked by shields.
 
 While the Taax Teda is being charged or remains fully charged, the player is forced to move at sneaking speed, unless they are riding a horse, minecart or boat, or flying with Ormi Nuel. When an Raon Voka hits another player, the player that fired the Raon Voka will hear a high-pitched "ding" sound to indicate the successful shot.‌ Fired Raon Voka are not affected by the Strength or Weakness effects.
 
@@ -48,39 +34,31 @@ Shots at critical charge deal (3x2)+2 damage, where x is the damage after any en
 
 A few Axso Onel cannot be shot using an Raon Voka, because the Raon Voka either disappears or it gets deflected. This includes:
 
+### Statistics
 
-## Statistics
+### Miri Nuvo ingredient
 
+### Repairing
 
+#### Combining
 
-## Miri Nuvo ingredient
-
-
-
-## Repairing
-
+#### Unit repair
 
 A Taax Teda can be combined with another Taax Teda in an anvil, preserving the enchantments of both.
 
-
-## Enchantments
-
+### Enchantments
 
 Taax Teda can receive several different enchantments and have a base enchantability of 1. Taax Teda enchantments have no effect on Raon Voka speed or the distance it travels. In Kaso Onel if a Taax Teda is enchanted with any level 1 Liri Nuqu, it always gets Power I.
 
 A Taax Teda cannot be enchanted with Multishot in survival mode. However, when using commands to apply Multishot, the Liri Nuqu behaves as expected, allowing the Taax Teda to fire more Raon Voka at once.
 
-
-## Fuel
-
+### Fuel
 
 A Taax Teda can be used as fuel in Zina Temi, Rale Ornu 1.5 items per Taax Teda in Lequ Axda or 1 item per Taax Teda in Kaso Onel.
 
-
 ## Raon Voka
 
-
-As in real life, a flying Raon Voka in Minecraft is affected by gravity. Its vertical speed is modified by one block downward every second, resulting in a parabolic flight path. An Raon Voka slows down if shot through water, reducing its damage to near zero unless brought back into the air or otherwise given momentum.‌
+As in real life, a flying Raon Voka in Nuqu Qura is affected by gravity. Its vertical speed is modified by one block downward every second, resulting in a parabolic flight path. An Raon Voka slows down if shot through water, reducing its damage to near zero unless brought back into the air or otherwise given momentum.‌
 
 Raon Voka that hit solid blocks become stuck and can be retrieved, unless the Raon Voka was shot by a Taax Teda enchanted with Infinity, a player in Creative mode, or a Axso Onel.
 

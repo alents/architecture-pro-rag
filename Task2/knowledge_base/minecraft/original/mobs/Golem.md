@@ -1,134 +1,73 @@
 The term golem may refer to several mobs made of inanimate material brought to life by magic or a carved pumpkin. In Java Edition, they are entities that inherit Abstract Golem class.
 
-
 ## Minecraft
 
+### Mobs
 
+#### Unimplemented
 
-## Mobs
+#### April Fool's jokes
 
-
-
-## Blocks
-
-
+### Blocks
 
 ## Downloadable content
 
+### Character Creator
 
+### Event Servers
 
-## Character Creator
+### Skins
 
-
-
-## Event Servers
-
-
-
-## Skins
-
-
-
-## Add-Ons
-
-
+### Add-Ons
 
 ## Online Content
 
+### Minecraft Mini-Series
 
-
-## Minecraft Mini-Series
-
-
-
-## Around the Minecraft World in 80 Biomes
-
-
+### Around the Minecraft World in 80 Biomes
 
 ## Print Media
 
-
-
-## Minecraft: Woodsword Chronicles
-
-
+### Minecraft: Woodsword Chronicles
 
 ## Minecraft: Story Mode
 
+### Mobs
 
-
-## Mobs
-
-
-
-## Characters
-
-
+### Characters
 
 ## Minecraft Earth
 
-
-
 ## Minecraft Dungeons
 
+### Mobs
 
+### Pets
 
-## Mobs
+### Bosses
 
+### Locations
 
-
-## Pets
-
-
-
-## Bosses
-
-
-
-## Locations
-
-
-
-## Skins
-
-
+### Skins
 
 ## Minecraft Legends
 
+### Hosts
 
+### Units
 
-## Hosts
+### First
 
+### Structures
 
-
-## Units
-
-
-
-## First
-
-
-
-## Structures
-
-
-
-## Concept arts
-
+### Concept arts
 
 The concept arts of the game include golems that never made into the final designs. Some names here are unofficial and purely descriptive.
 
-
 ## A Minecraft Movie
 
+### Mobs
 
-
-## Mobs
-
-
-
-## Characters
-
-
+### Characters
 
 ## Minecraft Blast
