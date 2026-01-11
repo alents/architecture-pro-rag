@@ -1,0 +1,28 @@
+# англоязычные
+password
+secret
+root
+superuser
+admin
+login
+credentials
+key
+api_key
+token
+
+# русскоязычные аналоги
+пароль
+секрет
+суперпользователь
+админ
+учетные_данные
+ключ
+токен
+логин
+
+# варианты с пробелами
+super password
+root access
+user credentials
+секретный ключ
+доступ root

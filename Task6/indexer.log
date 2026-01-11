@@ -1,0 +1,42 @@
+2026-01-11 20:29:57,055 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Skeleton.md, chunks added: 5
+2026-01-11 20:29:57,275 [INFO] Indexed file knowledge_base/minecraft/target/items/Diamond.md, chunks added: 1
+2026-01-11 20:29:57,386 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Redstone Lamp.md, chunks added: 1
+2026-01-11 20:29:57,483 [INFO] Indexed file knowledge_base/minecraft/target/items/Apple.md, chunks added: 1
+2026-01-11 20:29:57,882 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Furnace.md, chunks added: 2
+2026-01-11 20:29:58,259 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Snow Golem.md, chunks added: 2
+2026-01-11 20:29:58,462 [INFO] Indexed file knowledge_base/minecraft/target/items/Diamond Sword.md, chunks added: 1
+2026-01-11 20:29:58,660 [INFO] Indexed file knowledge_base/minecraft/target/items/Bucket.md, chunks added: 1
+2026-01-11 20:29:58,780 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Block of Diamond.md, chunks added: 1
+2026-01-11 20:29:59,155 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Observer.md, chunks added: 2
+2026-01-11 20:30:00,087 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Enderman.md, chunks added: 5
+2026-01-11 20:30:00,129 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Instruction.md, chunks added: 1
+2026-01-11 20:30:00,303 [INFO] Indexed file knowledge_base/minecraft/target/items/Compass.md, chunks added: 1
+2026-01-11 20:30:00,454 [INFO] Indexed file knowledge_base/minecraft/target/items/Iron Ingot.md, chunks added: 1
+2026-01-11 20:30:00,599 [INFO] Indexed file knowledge_base/minecraft/target/items/Lava Bucket.md, chunks added: 1
+2026-01-11 20:30:00,809 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Crafting Table.md, chunks added: 1
+2026-01-11 20:30:02,114 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Hopper.md, chunks added: 7
+2026-01-11 20:30:02,694 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Sheep.md, chunks added: 3
+2026-01-11 20:30:03,602 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Chest.md, chunks added: 5
+2026-01-11 20:30:03,755 [INFO] Indexed file knowledge_base/minecraft/target/items/Gold Ingot.md, chunks added: 1
+2026-01-11 20:30:03,927 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Lever.md, chunks added: 1
+2026-01-11 20:30:04,491 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Redstone Repeater.md, chunks added: 3
+2026-01-11 20:30:04,661 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Block of Redstone.md, chunks added: 1
+2026-01-11 20:30:04,818 [INFO] Indexed file knowledge_base/minecraft/target/items/Golden Apple.md, chunks added: 1
+2026-01-11 20:30:05,389 [INFO] Indexed file knowledge_base/minecraft/target/items/Bow.md, chunks added: 3
+2026-01-11 20:30:06,139 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Redstone Comparator.md, chunks added: 4
+2026-01-11 20:30:06,696 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Spider.md, chunks added: 3
+2026-01-11 20:30:07,082 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Cow.md, chunks added: 2
+2026-01-11 20:30:07,272 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Button.md, chunks added: 1
+2026-01-11 20:30:08,580 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Iron Golem.md, chunks added: 7
+2026-01-11 20:30:08,968 [INFO] Indexed file knowledge_base/minecraft/target/items/Iron Sword.md, chunks added: 2
+2026-01-11 20:30:09,547 [INFO] Indexed file knowledge_base/minecraft/target/items/Enchanted Book.md, chunks added: 3
+2026-01-11 20:30:11,002 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Zombie.md, chunks added: 8
+2026-01-11 20:30:11,125 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Golem.md, chunks added: 1
+2026-01-11 20:30:11,869 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Ender Dragon.md, chunks added: 4
+2026-01-11 20:30:12,015 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Block of Iron.md, chunks added: 1
+2026-01-11 20:30:12,584 [INFO] Indexed file knowledge_base/minecraft/target/items/Arrow.md, chunks added: 3
+2026-01-11 20:30:13,327 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Piston.md, chunks added: 4
+2026-01-11 20:30:13,880 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Creeper.md, chunks added: 3
+2026-01-11 20:30:14,264 [INFO] Indexed file knowledge_base/minecraft/target/blocks/Sticky Piston.md, chunks added: 2
+2026-01-11 20:31:30,811 [INFO] Deleted file knowledge_base/minecraft/target/mobs/Zombie.md, chunks removed: 8
+2026-01-11 21:30:13,024 [INFO] Indexed file knowledge_base/minecraft/target/mobs/Zombie.md, chunks added: 8

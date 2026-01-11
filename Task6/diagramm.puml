@@ -1,0 +1,47 @@
+@startuml
+skinparam linetype ortho
+skinparam shadowing false
+skinparam package {
+    BorderColor black
+    BackgroundColor #F8F8F8
+}
+skinparam node {
+    BackgroundColor #DDEEFF
+    BorderColor black
+    roundCorner 10
+    FontSize 12
+    FontColor black
+    Padding 10
+}
+
+top to bottom direction
+
+actor Cron as cron
+
+package "Source" {
+    database "Knowledge Base\n(minecraft/target/...)" as KB
+}
+
+package "Pipeline" {
+    node "Update Index Script\n(update_index.py)" as Script
+    file "Snapshot\nkb_snapshot.json" as Snapshot
+}
+
+package "Storage" {
+    database "Vector Index\n(ChromaDB)" as Index
+}
+
+package "Logs" {
+    file "Indexer Log\n(indexer.log)" as IndexLog
+    file "JSON Update Log\n(update_index.log)" as JsonLog
+}
+
+' Потоки данных
+cron --> Script : triggers periodically
+Script --> KB : scan for files
+Script --> Snapshot : read/update snapshot
+Script --> Index : store embeddings
+Script --> IndexLog : detailed per-file logs
+Script --> JsonLog : summary JSON log
+
+@enduml

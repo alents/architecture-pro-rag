@@ -3,6 +3,14 @@ from chromadb import PersistentClient
 from embedding_model import LocalBGEEncoder
 from groq import Groq
 from dotenv import load_dotenv
+import logging
+
+logging.basicConfig(
+    filename="rag_module.log",
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(name)s - %(message)s",
+)
+logger = logging.getLogger("rag_module")
 
 load_dotenv()
 
@@ -106,4 +114,7 @@ if __name__ == "__main__":
         q = input("Введите вопрос (или 'exit' для выхода): ")
         if q.lower() == "exit":
             break
-        print(ask_question(q))
+        answer = ask_question(q)
+        print(answer)
+        logger.info(f"Question: {q}")
+        logger.info(f"Answer: {answer}")
