@@ -1,0 +1,13 @@
+Diamond
+Iron Ingot
+Gold Ingot
+Diamond Sword
+Iron Sword
+Bow
+Arrow
+Enchanted Book
+Apple
+Golden Apple
+Bucket
+Lava Bucket
+Compass
