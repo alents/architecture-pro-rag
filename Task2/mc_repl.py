@@ -66,6 +66,7 @@ if __name__ == "__main__":
                 result = replace_entities(text, registry)
 
             file_name = os.path.basename(doc_file)
+            file_name = replace_entities(file_name, registry)
 
             with open(os.path.join(target_categ_folder, file_name), "w", encoding="utf-8") as f:
                 f.write(result)

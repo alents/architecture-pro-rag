@@ -1,3 +1,4 @@
+#embedding_model.py
 from typing import List
 import numpy as np
 from sentence_transformers import SentenceTransformer

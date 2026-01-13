@@ -9,7 +9,7 @@ from gen_embedings import generate_embeddings
 # --------------------------
 
 DOC_ROOT = Path(__file__).resolve().parents[1] / "Task2"
-CHROMA_DB_PATH = DOC_ROOT / "chroma_store"
+CHROMA_DB_PATH = "../chroma_store"
 COLLECTION_NAME = "minecraft_corpus"
 
 # Логирование

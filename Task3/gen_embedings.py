@@ -1,3 +1,4 @@
+#gen_embedings.py
 from typing import List, Dict
 from embedding_model import LocalBGEEncoder
 

@@ -1,3 +1,4 @@
+#chunk_embed_pipeline.py
 import chunking
 from gen_embedings import generate_embeddings
 from pathlib import Path
