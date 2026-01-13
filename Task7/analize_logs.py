@@ -2,48 +2,70 @@ import json
 from collections import defaultdict
 
 LOG_FILE = "logs.jsonl"
+GOLDEN_FILE = "golden_questions.jsonl"
 THRESHOLD = 0.7  # минимальный completeness_score для корректного ответа
 
 
-def load_logs(path):
-    logs = []
+def load_jsonl(path):
+    data = []
     with open(path, "r", encoding="utf-8") as f:
         for line in f:
             try:
-                logs.append(json.loads(line))
+                data.append(json.loads(line))
             except json.JSONDecodeError:
                 continue
-    return logs
+    return data
 
 
-def analyze(logs):
+def build_golden_dict(golden_list):
+    """
+    Создаём словарь: query -> expected_in_db (True/False)
+    """
+    golden_dict = {}
+    for item in golden_list:
+        expected_in_db = item.get("expected_in_db", True)
+        query = item["query"]
+        golden_dict[query] = expected_in_db
+    return golden_dict
+
+
+def analyze(logs, golden_dict):
     failures = []
     topic_stats = defaultdict(lambda: {"failures": 0, "total": 0})
     missing_sources = 0
+    negative_test_errors = 0
 
     for entry in logs:
+        query = entry.get("query")
         answer_found = entry.get("answer_found", False)
         completeness = entry.get("completeness_score", 0.0)
         sources = entry.get("sources", [])
+        expected_in_db = golden_dict.get(query, True)  # по умолчанию True
 
-        bad = (not answer_found) or (completeness < THRESHOLD)
-        if bad:
-            failures.append(entry)
-
-        if sources:
-            # Каждый найденный источник считается участником ответа
-            for src in sources:
-                topic_stats[src]["total"] += 1
-                if bad:
-                    topic_stats[src]["failures"] += 1
+        if expected_in_db:
+            # Вопрос должен быть покрыт базой
+            bad = (not answer_found) or (completeness < THRESHOLD)
+            if bad:
+                failures.append(entry)
+            if sources:
+                for src in sources:
+                    topic_stats[src]["total"] += 1
+                    if bad:
+                        topic_stats[src]["failures"] += 1
+            else:
+                missing_sources += 1
         else:
-            # Полное отсутствие источников
-            missing_sources += 1
+            # Negative test: ответа быть не должно
+            if answer_found and completeness > 0:
+                negative_test_errors += 1
+                failures.append(entry)
+            # источники игнорируем
+            continue
 
-    return failures, topic_stats, missing_sources
+    return failures, topic_stats, missing_sources, negative_test_errors
 
 
-def generate_conclusions(topic_stats, failures, missing_sources):
+def generate_conclusions(topic_stats, failures, missing_sources, negative_test_errors):
     poorly_covered = []
     for topic, data in topic_stats.items():
         total = data["total"]
@@ -51,11 +73,12 @@ def generate_conclusions(topic_stats, failures, missing_sources):
         if total == 0:
             continue
         ratio = bad / total
-        if ratio >= 0.30:  # условный порог "плохо покрытых" тем
+        if ratio >= 0.30:  # порог для "плохо покрытых тем"
             poorly_covered.append((topic, ratio, bad, total))
 
     conclusions = {
         "total_failures": len(failures) + missing_sources,
+        "negative_test_errors": negative_test_errors,
         "poorly_covered_topics": [
             {
                 "topic": t[0],
@@ -79,10 +102,11 @@ def generate_conclusions(topic_stats, failures, missing_sources):
 
 
 def print_report(conclusions):
-    print("\n--- KNOWLEDGE BASE GAP REPORT ---\n")
+    print("\n--- KNOWLEDGE BASE REPORT ---\n")
 
     print(f"Пробелов выявлено: {conclusions['total_failures']}")
-    print(f"Вопросов без источников: {conclusions['missing_sources']}\n")
+    print(f"Вопросов без источников: {conclusions['missing_sources']}")
+    print(f"Ошибок на negative tests: {conclusions['negative_test_errors']}\n")
 
     print("Плохо покрытые темы:")
     if not conclusions["poorly_covered_topics"]:
@@ -102,9 +126,12 @@ def print_report(conclusions):
 
 
 def main():
-    logs = load_logs(LOG_FILE)
-    failures, topic_stats, missing_sources = analyze(logs)
-    conclusions = generate_conclusions(topic_stats, failures, missing_sources)
+    logs = load_jsonl(LOG_FILE)
+    golden_list = load_jsonl(GOLDEN_FILE)
+    golden_dict = build_golden_dict(golden_list)
+
+    failures, topic_stats, missing_sources, negative_test_errors = analyze(logs, golden_dict)
+    conclusions = generate_conclusions(topic_stats, failures, missing_sources, negative_test_errors)
     print_report(conclusions)
 
 
